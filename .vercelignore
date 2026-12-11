@@ -1,0 +1,26 @@
+# Không tải cấu hình bí mật hoặc môi trường local vào bản triển khai.
+.env
+.env.*
+!.env.example
+!.env.vercel.example
+.venv/
+venv/
+.git/
+.vercel/
+__pycache__/
+**/__pycache__/
+*.py[cod]
+.pytest_cache/
+*.log
+*.db
+*.sqlite
+*.sqlite3
+# Runtime chỉ cần model đã train, không cần dataset và bài kiểm thử.
+data/
+tests/
+docs/
+train_model.py
+model/*.metrics.json
+README.md
+DEPLOY_VERCEL.md
+# Giữ lại model/priority_model.pkl, templates/ và static/ để backend sử dụng.

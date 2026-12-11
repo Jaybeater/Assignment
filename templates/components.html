@@ -1,0 +1,13 @@
+{# Các macro dùng chung cho icon, nhãn ưu tiên, trạng thái và lỗi từng trường. #}
+{% macro icon(name, extra_class='') -%}
+<svg class="icon {{ extra_class }}" aria-hidden="true" focusable="false"><use href="#icon-{{ name }}"></use></svg>
+{%- endmacro %}
+{% macro priority_badge(priority) -%}
+<span class="badge-priority priority-{{ priority | lower }}"><span class="badge-dot"></span>{{ {'High': 'Cao', 'Medium': 'Trung bình', 'Low': 'Thấp'}.get(priority, priority) }}</span>
+{%- endmacro %}
+{% macro status_badge(status) -%}
+<span class="badge-status status-{{ status | lower }}">{{ icon('check' if status == 'Completed' else 'clock' if status == 'Pending' else 'loader') }}{{ {'Pending': 'Chờ xử lý', 'Processing': 'Đang xử lý', 'Completed': 'Hoàn tất'}.get(status, status) }}</span>
+{%- endmacro %}
+{% macro field_errors(field, errors) -%}
+{% for error in errors if error.loc and error.loc[0] == field %}<span class="field-error" id="{{ field }}-error">{{ error.msg }}</span>{% endfor %}
+{%- endmacro %}

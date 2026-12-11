@@ -1,0 +1,42 @@
+{% from 'components.html' import icon %}{# Nhập macro icon dùng chung. #}
+{% set current_page = page | default('orders') %}{# Đánh dấu mục điều hướng của trang hiện tại. #}
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#2563eb">
+  <title>{% block title %}Quản lý đơn hàng{% endblock %} · OrderAI</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='12' fill='%232563eb'/%3E%3Cpath d='m20 9 11 6-11 6-11-6 11-6Zm-11 6v13l11 6 11-6V15M20 21v13' fill='none' stroke='white' stroke-width='2'/%3E%3C/svg%3E">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">{# Giữ Bootstrap của bài thực hành. #}
+  <link href="{{ url_for('static', path='/css/app.css') }}" rel="stylesheet">{# CSS riêng điều chỉnh bố cục, màu sắc và responsive. #}
+  <script src="{{ url_for('static', path='/js/app.js') }}" defer></script>{# Chỉ chạy script sau khi HTML được đọc xong. #}
+</head>
+<body>
+  {% include 'icons.html' %}
+  <a class="skip-link" href="#main-content">Chuyển đến nội dung chính</a>{# Hỗ trợ điều hướng bằng bàn phím. #}
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar" aria-label="Điều hướng chính">
+      <a class="brand" href="{{ url_for('orders_page') }}" aria-label="OrderAI – Danh sách đơn hàng"><span class="brand-mark">{{ icon('box') }}</span><span>Order<span class="brand-accent">AI</span><small>QUẢN LÝ ĐƠN HÀNG</small></span></a>
+      <p class="nav-caption">KHÔNG GIAN LÀM VIỆC</p>
+      <nav class="nav-list">
+        <a class="nav-link {{ 'is-active' if current_page == 'orders' else '' }}" href="{{ url_for('orders_page') }}" {% if current_page == 'orders' %}aria-current="page"{% endif %}>{{ icon('grid') }}<span>Tổng quan</span></a>
+        <a class="nav-link {{ 'is-active' if current_page == 'create' else '' }}" href="{{ url_for('create_order_page') }}" {% if current_page == 'create' %}aria-current="page"{% endif %}>{{ icon('plus') }}<span>Tạo đơn hàng</span></a>
+        <a class="nav-link" href="{{ url_for('orders_page') }}#email-logs">{{ icon('mail') }}<span>Nhật ký email AI</span><span class="nav-ai-tag">AI</span></a>
+      </nav>
+      <p class="nav-caption nav-caption-second">TÀI NGUYÊN</p>
+      <nav class="nav-list"><a class="nav-link" href="/docs" target="_blank" rel="noopener">{{ icon('code') }}<span>Tài liệu API</span>{{ icon('arrow', 'nav-external') }}</a></nav>
+      <div class="sidebar-note"><span class="sidebar-note-icon">{{ icon('sparkles') }}</span><h2>Thêm một chút AI.<br>Bớt một phần việc.</h2><p>Tự phân loại ưu tiên và soạn email cho đơn hàng cần xử lý sớm.</p><span class="sidebar-note-foot">Làm việc thông minh hơn {{ icon('arrow') }}</span></div>
+      <div class="workspace"><span class="workspace-avatar">{{ icon('box') }}</span><span><strong>Không gian thực hành</strong><small>Assignment · AI với Python</small></span></div>
+    </aside>
+    <button class="sidebar-backdrop" type="button" aria-label="Đóng menu" hidden></button>{# Nền mờ để đóng menu trên điện thoại. #}
+    <div class="main-shell">
+      <header class="topbar"><div class="topbar-left"><button class="icon-button mobile-menu" type="button" aria-controls="sidebar" aria-expanded="false" aria-label="Mở menu">{{ icon('menu') }}</button><span class="breadcrumb-root">Không gian làm việc</span>{{ icon('chevron', 'breadcrumb-chevron') }}<span class="breadcrumb-current">{% block breadcrumb %}Tổng quan{% endblock %}</span></div><span class="topbar-label">{{ icon('sparkles') }} AI hỗ trợ vận hành</span></header>
+      <main class="page-content" id="main-content" tabindex="-1">{% block content %}{% endblock %}</main>{# Trang con cung cấp nội dung trong block. #}
+      <footer class="page-footer"><span>OrderAI <span class="footer-dot">·</span> Quản lý đơn hàng thông minh</span><span>Được hỗ trợ bởi Machine Learning & Gemini</span></footer>
+    </div>
+  </div>
+  <div class="toast-message" id="ui-toast" role="status" aria-live="polite" hidden></div>{# Hiện kết quả sao chép cho người dùng và trình đọc màn hình. #}
+  {% block dialogs %}{% endblock %}
+</body>
+</html>

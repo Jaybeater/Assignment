@@ -1,0 +1,11 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": "fastapi",
+  "functions": {
+    "*.py": {
+      "maxDuration": 120,
+      "includeFiles": "{templates/**,static/**,model/priority_model.pkl}",
+      "excludeFiles": "{.venv/**,tests/**,docs/**,data/**,train_model.py,**/__pycache__/**,**/*.pyc,model/*.metrics.json}"
+    }
+  }
+}

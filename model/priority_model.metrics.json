@@ -1,0 +1,106 @@
+{
+  "accuracy": 1.0,
+  "train_accuracy": 1.0,
+  "test_accuracy": 1.0,
+  "train_f1_macro": 1.0,
+  "test_f1_macro": 1.0,
+  "train_test_gap": 0.0,
+  "cv_f1_macro_scores": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+  ],
+  "cv_f1_macro_mean": 1.0,
+  "cv_f1_macro_std": 0.0,
+  "cv_train_f1_macro_mean": 1.0,
+  "cv_folds": 5,
+  "best_params": {
+    "classifier__C": 0.1,
+    "tfidf__min_df": 2
+  },
+  "split_method": "StratifiedGroupKFold",
+  "similarity_threshold": 0.85,
+  "train_groups": 585,
+  "test_groups": 145,
+  "train_rows": 705,
+  "test_rows": 177,
+  "source_rows": 900,
+  "usable_rows": 882,
+  "equivalent_rows_removed": 18,
+  "class_counts": {
+    "Low": 296,
+    "High": 293,
+    "Medium": 293
+  },
+  "train_class_counts": {
+    "Low": 237,
+    "High": 234,
+    "Medium": 234
+  },
+  "test_class_counts": {
+    "High": 59,
+    "Low": 59,
+    "Medium": 59
+  },
+  "random_state": 42,
+  "sklearn_version": "1.9.0",
+  "dataset_sha256": "8d22b3a90d159361aee13b739fb3b5631888bff8685eaf41ad58a243c2d4ec8b",
+  "classification_report": {
+    "High": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 59.0
+    },
+    "Medium": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 59.0
+    },
+    "Low": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 59.0
+    },
+    "accuracy": 1.0,
+    "macro avg": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 177.0
+    },
+    "weighted avg": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 177.0
+    }
+  },
+  "confusion_matrix_labels": [
+    "High",
+    "Medium",
+    "Low"
+  ],
+  "confusion_matrix": [
+    [
+      59,
+      0,
+      0
+    ],
+    [
+      0,
+      59,
+      0
+    ],
+    [
+      0,
+      0,
+      59
+    ]
+  ],
+  "evaluation_note": "Gom nhóm chỉ phát hiện câu gần trùng về từ/ngram, không bảo đảm tách hết mẫu câu hay ngữ nghĩa tương đương. Điểm cao trên CSV hiện có chưa chứng minh nhận diện tốt đơn hàng thực tế; cần tập đánh giá bên ngoài có nhãn đã kiểm chứng."
+}

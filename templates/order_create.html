@@ -1,0 +1,38 @@
+{% extends 'base.html' %}
+{% from 'components.html' import icon, field_errors %}
+{% set editing = order_id is not none %}{# Form chung cho thêm mới và chỉnh sửa. #}
+{% set page = 'edit' if editing else 'create' %}
+{% set status_labels = {'Pending': 'Chờ xử lý', 'Processing': 'Đang xử lý', 'Completed': 'Hoàn tất'} %}{# Chỉ đổi nhãn hiển thị, giá trị gửi đi vẫn theo schema. #}
+{% block title %}{{ 'Sửa đơn #' ~ order_id if editing else 'Tạo đơn hàng mới' }}{% endblock %}
+{% block breadcrumb %}{{ 'Chỉnh sửa đơn hàng' if editing else 'Tạo đơn hàng' }}{% endblock %}
+{% block content %}
+  <a class="back-link" href="{{ url_for('orders_page') }}">{{ icon('back') }} Trở về danh sách đơn hàng</a>
+  <section class="page-heading form-page-heading"><div><span class="eyebrow">{{ 'CẬP NHẬT THÔNG TIN' if editing else 'THÊM MỚI' }}</span><h1>{{ 'Chỉnh sửa đơn #' ~ ('%03d' | format(order_id)) if editing else 'Tạo đơn hàng mới' }}</h1><p>{{ 'Cập nhật thông tin. AI sẽ phân loại lại mức ưu tiên từ mô tả của bạn.' if editing else 'Bạn nhập thông tin. AI hỗ trợ sắp xếp mức ưu tiên và soạn email.' }}</p></div><span class="form-page-icon">{{ icon('edit' if editing else 'box') }}</span></section>
+  <div class="form-layout">
+    <section class="panel form-panel" aria-labelledby="form-heading">
+      <div class="panel-heading"><div class="section-title"><span class="section-icon">{{ icon('file') }}</span><h2 id="form-heading">Thông tin đơn hàng</h2></div><span class="subtle-text">* Thông tin bắt buộc</span></div>
+      <form class="order-form" method="post" action="{{ url_for('edit_order_form', order_id=order_id) if editing else url_for('create_order_form') }}" data-order-form>
+        {% if errors %}{# Render lại lỗi và dữ liệu đã nhập khi Pydantic trả về mã 422. #}
+        <div class="notice notice-error form-errors" role="alert" tabindex="-1"><span>{{ icon('info') }}</span><div><strong>Kiểm tra lại thông tin nhé</strong><ul>{% for error in errors %}<li>{{ {'customer_name': 'Tên khách hàng', 'product_description': 'Mô tả đơn hàng', 'status': 'Trạng thái'}.get(error.loc[0], error.loc | join('.')) if error.loc else 'Dữ liệu' }}: {{ error.msg }}</li>{% endfor %}</ul></div></div>
+        {% endif %}
+        <div class="field-group">
+          <label for="customer_name">Tên khách hàng <span class="required-mark">*</span></label>
+          <div class="input-with-icon">{{ icon('user') }}<input id="customer_name" name="customer_name" type="text" maxlength="150" required value="{{ values.get('customer_name', '') }}" autocomplete="name" placeholder="Nhập tên khách hàng" aria-describedby="customer-hint{% if errors | selectattr('loc.0', 'equalto', 'customer_name') | list %} customer_name-error{% endif %}" aria-invalid="{{ 'true' if errors | selectattr('loc.0', 'equalto', 'customer_name') | list else 'false' }}"></div>
+          <p class="field-hint" id="customer-hint">Tên khách hàng sẽ được sử dụng trong email xác nhận.</p>{{ field_errors('customer_name', errors) }}
+        </div>
+        <div class="field-group">
+          <div class="field-label-row"><label for="product_description">Mô tả đơn hàng <span class="required-mark">*</span></label><span class="field-tag">{{ icon('sparkles') }} AI phân loại</span></div>
+          <textarea id="product_description" name="product_description" rows="7" minlength="5" maxlength="10000" required placeholder="Ví dụ: Đặt 5 bàn phím cho văn phòng, giao tiêu chuẩn trong 3 ngày làm việc…" aria-describedby="description-hint{% if errors | selectattr('loc.0', 'equalto', 'product_description') | list %} product_description-error{% endif %}" aria-invalid="{{ 'true' if errors | selectattr('loc.0', 'equalto', 'product_description') | list else 'false' }}">{{ values.get('product_description', '') }}</textarea>
+          <div class="field-meta"><p class="field-hint" id="description-hint">Mô tả rõ sản phẩm, số lượng và thời gian cần giao. Tối thiểu 5 ký tự.</p><span class="character-count" id="description-count" hidden>0 / 10.000</span></div>{{ field_errors('product_description', errors) }}
+        </div>
+        <div class="field-group status-field"><label for="status">Trạng thái <span class="required-mark">*</span></label><div class="select-field form-select-field"><select id="status" name="status" required aria-describedby="status-hint{% if errors | selectattr('loc.0', 'equalto', 'status') | list %} status-error{% endif %}" aria-invalid="{{ 'true' if errors | selectattr('loc.0', 'equalto', 'status') | list else 'false' }}">{% if values.get('status', 'Pending') not in statuses %}<option value="" selected disabled>Chọn trạng thái</option>{% endif %}{% for status in statuses %}<option value="{{ status }}" {% if values.get('status', 'Pending') == status %}selected{% endif %}>{{ status_labels.get(status, status) }}</option>{% endfor %}</select>{{ icon('down') }}</div><p class="field-hint" id="status-hint">Theo dõi tiến độ xử lý của đơn hàng.</p>{{ field_errors('status', errors) }}</div>
+        <div class="form-footer"><span>{{ icon('shield') }} Dữ liệu được kiểm tra khi lưu</span><div class="form-actions"><a class="button button-white" href="{{ url_for('orders_page') }}">Hủy</a><button class="button button-primary" type="submit" data-submit-button>{{ icon('check' if editing else 'plus') }}<span>{{ 'Lưu thay đổi' if editing else 'Tạo đơn hàng' }}</span></button></div></div>
+      </form>
+    </section>
+    <aside class="form-aside" aria-label="Hướng dẫn xử lý đơn hàng">
+      <section class="ai-guide"><span class="ai-guide-icon">{{ icon('sparkles') }}</span><span class="ai-guide-eyebrow">TRỢ LÝ THÔNG MINH</span><h2>Bạn tập trung vào <br>khách hàng. <br>AI hỗ trợ phần còn lại.</h2><p>Mức ưu tiên được xác định từ chính mô tả đơn hàng bạn cung cấp.</p><div class="priority-preview"><span><i class="tiny-dot high-dot"></i>Cao</span><span><i class="tiny-dot medium-dot"></i>Trung bình</span><span><i class="tiny-dot low-dot"></i>Thấp</span></div></section>
+      <section class="workflow-guide"><h2>Sau khi bạn lưu</h2><ol><li><span class="workflow-step">1</span><div><strong>Lưu thông tin đơn hàng</strong><p>Dữ liệu được kiểm tra và lưu vào hệ thống.</p></div></li><li><span class="workflow-step">2</span><div><strong>{{ 'Phân loại lại mức ưu tiên' if editing else 'AI phân loại mức ưu tiên' }}</strong><p>Mô tả được phân loại thành Cao, Trung bình hoặc Thấp.</p></div></li><li><span class="workflow-step">3</span><div><strong>{{ 'Cập nhật danh sách' if editing else 'Soạn email cho đơn Cao' }}</strong><p>{{ 'Nhật ký email cũ được giữ lại. Sửa đơn không tạo bản nháp mới.' if editing else 'Gemini soạn bản nháp chạy nền. Xem kết quả ở Nhật ký email AI.' }}</p></div></li></ol></section>
+      <div class="form-tip">{{ icon('info') }}<p>{{ 'Mức ưu tiên được dự đoán lại mỗi khi lưu thay đổi mô tả.' if editing else 'Ghi rõ nhu cầu giao hàng giúp mô hình phân loại phù hợp hơn.' }}</p></div>
+    </aside>
+  </div>
+{% endblock %}

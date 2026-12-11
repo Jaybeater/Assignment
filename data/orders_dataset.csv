@@ -1,0 +1,901 @@
+order_id,customer_name,product_description,priority,status
+1,Ngô Thanh Thảo,"Khách mua lẻ 1 đầu đọc thẻ nhớ USB giá rẻ, không vội nhận hàng, giao tiết kiệm trong 1 tuần",Low,Processing
+2,Global Tech Solutions,"Đơn ưu tiên cao: 12 máy trạm workstation, gửi bù gấp do giao thiếu hàng",High,Processing
+3,Võ Thị Ngọc,"Khách mua lẻ 2 nút che cổng USB chống bụi, giao chậm không gấp",Low,Completed
+4,Global Tech Solutions,"Cần giao gấp ngay 5 máy chiếu 4K, cho đoàn công tác chuẩn bị lên đường",High,Pending
+5,Ngân hàng ACB - CN HCM,"Đơn hàng khẩn cấp: 50 tai nghe tổng đài chống ồn, yêu cầu giao hỏa tốc nội thành",High,Pending
+6,Ngô Thanh Thảo,"Mua thêm 2 móc treo tai nghe dán cạnh bàn, không gấp, giao tiết kiệm 5-7 ngày",Low,Pending
+7,Công ty Kế toán Minh Tâm,"Đơn hàng văn phòng gồm 1 laptop sinh viên học lập trình, giao giờ hành chính trong tuần này",Medium,Pending
+8,Ngân hàng ACB - CN HCM,"Khách doanh nghiệp VIP yêu cầu gấp ổ cứng RAID cho máy chủ, cho bệnh viện dùng ngay trong chiều nay",High,Pending
+9,Ngô Thanh Thảo,"Đơn phụ kiện giá rẻ: 5 cái kẹp giữ dây điện bàn làm việc, không vội nhận hàng, giao tiết kiệm trong 1 tuần",Low,Processing
+10,Lê Hoàng Nam,"Khách đặt 4 thanh RAM 16GB DDR4, không quá gấp, giao trong 3 ngày làm việc",Medium,Completed
+11,Đỗ Minh Tuấn,"Khách mua lẻ 3 ốp lưng điện thoại và kính cường lực, không cần vội, giao tuần sau cũng được",Low,Completed
+12,Ngân hàng ACB - CN HCM,"Yêu cầu giao ngay trong ngày điện thoại flagship tặng đối tác, rất gấp, ưu tiên xử lý ngay lập tức",High,Processing
+13,Bệnh viện Quốc tế Ánh Dương,"Đơn bảo hành đổi mới khẩn cấp 15 màn hình đồ họa, trước giờ phát sóng trực tiếp tối nay",High,Processing
+14,Bùi Thị Mai,"Đơn hàng tiêu chuẩn 1 máy đọc sách kèm bao da, không quá gấp, giao trong 3 ngày làm việc",Medium,Completed
+15,Vũ Thu Hà,"Khách hàng cá nhân đặt 2 bàn phím cơ không dây, vận chuyển tiêu chuẩn toàn quốc 2-4 ngày",Medium,Processing
+16,Ngân hàng ACB - CN HCM,"Cần ship hỏa tốc 25 camera an ninh, rất gấp, ưu tiên xử lý ngay lập tức",High,Completed
+17,Ngân hàng ACB - CN HCM,"Đơn ưu tiên cao: 12 máy trạm workstation, cho sự kiện khai trương ngày mai",High,Completed
+18,Ngô Thanh Thảo,"Đơn hàng phụ kiện nhỏ: 1 bộ nút keycap trang trí bàn phím, giá trị thấp, gửi đơn gom tiết kiệm",Low,Processing
+19,Võ Thị Ngọc,"Đặt lẻ 1 bọc dây sạc chống gãy, giao chậm không gấp",Low,Pending
+20,Global Tech Solutions,"Khách VIP đặt gấp 8 bộ lưu điện UPS công suất lớn, cho trung tâm dữ liệu đang cần thay gấp",High,Completed
+21,Ngân hàng ACB - CN HCM,"Emergency replacement MacBook Pro laptops needed immediately, priority express shipping today",High,Processing
+22,Văn phòng Luật Tân Tiến,"Regular customer ordered 13 external SSD drives for office team, standard shipping this week",Medium,Pending
+23,Công ty Logistics Đại Dương,"Khách VIP đặt gấp 12 máy trạm workstation, cho đoàn công tác chuẩn bị lên đường",High,Completed
+24,Lý Mỹ Linh,"Đặt lẻ 2 miếng kê cổ tay bằng mút mềm, mua để dùng dần, gửi bưu điện tiết kiệm",Low,Processing
+25,Ngân hàng ACB - CN HCM,"Cần giao gấp ngay máy in công nghiệp tốc độ cao, cho đoàn công tác chuẩn bị lên đường",High,Processing
+26,Tập đoàn Minh Long,"Emergency replacement security cameras needed immediately, priority express shipping today",High,Pending
+27,Công ty Kế toán Minh Tâm,"Mua 1 laptop sinh viên học lập trình, giao hàng tiêu chuẩn bình thường",Medium,Pending
+28,Lý Mỹ Linh,"Đơn phụ kiện giá rẻ: 2 sợi dây cáp sạc USB-C dự phòng, không vội nhận hàng, giao tiết kiệm trong 1 tuần",Low,Pending
+29,Tập đoàn Minh Long,"Đơn hàng đền bù khách VIP: linh kiện thay thế dây chuyền sản xuất, gửi bù gấp do giao thiếu hàng",High,Completed
+30,John Smith,"Đơn hàng văn phòng gồm 1 bảng vẽ điện tử, giao hàng tiêu chuẩn trong 2-3 ngày",Medium,Pending
+31,Phạm Quốc Bảo,"Đặt hàng bình thường 1 bảng vẽ điện tử, giao hàng nhanh tiêu chuẩn trong 2 ngày tới",Medium,Pending
+32,Tập đoàn Minh Long,"Yêu cầu giao ngay trong ngày điện thoại flagship tặng đối tác, yêu cầu giao hỏa tốc nội thành",High,Processing
+33,Tập đoàn FPT,"Cần giao trước 17h hôm nay 8 bộ lưu điện UPS công suất lớn, cho phòng họp tổng giám đốc sáng mai",High,Pending
+34,Huỳnh Tấn Phát,"Khách mua lẻ 1 dây đeo thẻ nhân viên và móc khóa, đơn nhỏ không ưu tiên, giao chậm tiết kiệm",Low,Completed
+35,Trần Thị Lan Anh,"Khách hàng cá nhân đặt 1 micro thu âm podcast, hẹn giao vào cuối tuần này",Medium,Processing
+36,Lê Hoàng Nam,"Khách đặt 2 bàn phím cơ không dây, giao hàng nhanh tiêu chuẩn trong 2 ngày tới",Medium,Completed
+37,Võ Thị Ngọc,"Budget order: 12 phone cases, cheapest slow delivery option whenever available",Low,Pending
+38,Công ty Kế toán Minh Tâm,"Standard business order 12 home office routers, deliver within 3 to 4 working days",Medium,Pending
+39,Phạm Quốc Bảo,"Đơn hàng tiêu chuẩn 1 laptop sinh viên học lập trình, giao hàng tiêu chuẩn bình thường",Medium,Pending
+40,Apex Enterprise Corp,Urgent express delivery needed today,High,Processing
+41,John Smith,"Đặt mua 1 máy pha cà phê cỡ nhỏ, không quá gấp, giao trong 3 ngày làm việc",Medium,Pending
+42,Phạm Quốc Bảo,"Khách hàng cá nhân đặt 1 ghế công thái học màu đen, nhận hàng trong 3 đến 5 ngày tới",Medium,Processing
+43,Trịnh Công Sơn,"Mua thêm 1 dây đeo thẻ nhân viên và móc khóa, chọn gói giao hàng chậm tiết kiệm",Low,Processing
+44,Tập đoàn Minh Long,"Đơn ưu tiên cao: máy chủ server Dell PowerEdge, cho bệnh viện dùng ngay trong chiều nay",High,Pending
+45,Đặng Quang Huy,"Đặt mua 1 máy đọc sách kèm bao da, vận chuyển tiêu chuẩn toàn quốc 2-4 ngày",Medium,Processing
+46,Công ty Logistics Đại Dương,High priority enterprise order: 2 4K projectors required before tomorrow morning,High,Pending
+47,Nguyễn Văn Minh,"Đơn hàng văn phòng gồm 2 camera gia đình trong nhà, giao trong tuần này giờ hành chính",Medium,Completed
+48,Huỳnh Tấn Phát,"Low priority order: 11 USB dust plugs, economy shipping no rush",Low,Completed
+49,Tập đoàn FPT,VIP order need immediately,High,Pending
+50,Tạ Quang Vinh,"Budget order: 5 phone cases, cheapest slow delivery option whenever available",Low,Completed
+51,Công ty Cơ khí Hòa Phát,"Đơn bảo hành đổi mới khẩn cấp 30 thiết bị phát wifi chuyên dụng, rất gấp, ưu tiên xử lý ngay lập tức",High,Completed
+52,Nguyễn Văn Minh,"Đặt hàng bình thường 5 tai nghe chụp tai Bluetooth, giao giờ hành chính trong tuần này",Medium,Pending
+53,John Smith,"Đơn hàng văn phòng gồm 2 ổ cứng di động 2TB, giao hàng tiêu chuẩn trong 2-3 ngày",Medium,Pending
+54,Bệnh viện Quốc tế Ánh Dương,"Cần giao trước 17h hôm nay bộ thiết bị hội nghị trực tuyến, yêu cầu giao hỏa tốc nội thành",High,Completed
+55,Trần Thị Lan Anh,"Đơn hàng tiêu chuẩn 2 camera gia đình trong nhà, nhận hàng trong 3 đến 5 ngày tới",Medium,Completed
+56,Hệ thống Siêu thị An Phát,"Cần ship hỏa tốc 12 máy trạm workstation, cho trung tâm dữ liệu đang cần thay gấp",High,Completed
+57,Lê Hoàng Nam,"Đơn mua sắm định kỳ 1 bảng vẽ điện tử, giao giờ hành chính trong tuần này",Medium,Completed
+58,Emily Le,"Khách mua lẻ 3 dây rút cố định cáp mạng, không vội nhận hàng, giao tiết kiệm trong 1 tuần",Low,Pending
+59,Công ty Truyền thông Sáng Tạo,"Cần ship hỏa tốc ổ cứng RAID cho máy chủ, trước giờ phát sóng trực tiếp tối nay",High,Completed
+60,Tập đoàn FPT,"Đặt gấp 5 máy lọc không khí công nghiệp, cho đoàn công tác chuẩn bị lên đường",High,Processing
+61,Alex Tran,"Budget order: 15 cable ties, cheapest slow delivery option whenever available",Low,Pending
+62,Huỳnh Tấn Phát,"Đơn hàng phụ kiện nhỏ: 2 nút che cổng USB chống bụi, không vội nhận hàng, giao tiết kiệm trong 1 tuần",Low,Completed
+63,Hệ thống Siêu thị An Phát,"Cần giao trước 17h hôm nay 50 tai nghe tổng đài chống ồn, phục vụ hội thảo quốc tế tối nay",High,Pending
+64,Đặng Quang Huy,"Khách đặt 1 bảng vẽ điện tử, hẹn giao vào cuối tuần này",Medium,Pending
+65,Dương Hải Yến,"Mua thêm 2 sợi dây cáp sạc USB-C dự phòng, không gấp, giao tiết kiệm 5-7 ngày",Low,Completed
+66,Huỳnh Tấn Phát,"No rush small purchase: 6 phone lanyards, standard economy mail",Low,Processing
+67,Nguyễn Văn Minh,"Mua 1 máy pha cà phê cỡ nhỏ, giao hàng nhanh tiêu chuẩn trong 2 ngày tới",Medium,Completed
+68,Tập đoàn Minh Long,"VIP customer urgent request: 14 industrial barcode printers, handle with top priority right away",High,Processing
+69,Apex Enterprise Corp,"Cần ship hỏa tốc bộ thiết bị hội nghị trực tuyến, cho sự kiện khai trương ngày mai",High,Completed
+70,Công ty Logistics Đại Dương,"Đơn bảo hành đổi mới khẩn cấp 5 máy chiếu 4K, cho trung tâm dữ liệu đang cần thay gấp",High,Processing
+71,Apex Enterprise Corp,"Cần ship hỏa tốc 10 iPad Pro, rất gấp, ưu tiên xử lý ngay lập tức",High,Completed
+72,Công ty Logistics Đại Dương,"Giao gấp trong 2 giờ ổ cứng RAID cho máy chủ, gửi bù gấp do giao thiếu hàng",High,Completed
+73,Tạ Quang Vinh,"Đặt lẻ 3 ốp lưng điện thoại và kính cường lực, chọn phương thức vận chuyển rẻ nhất",Low,Completed
+74,Emily Le,"Đơn phụ kiện giá rẻ: 2 túi đựng phụ kiện cáp sạc, giá trị thấp, gửi đơn gom tiết kiệm",Low,Pending
+75,Trần Thị Lan Anh,"Mua 1 máy pha cà phê cỡ nhỏ, giao giờ hành chính trong tuần này",Medium,Processing
+76,Lê Hoàng Nam,"Khách đặt 1 ghế công thái học màu đen, giao trong tuần này giờ hành chính",Medium,Processing
+77,Ngân hàng ACB - CN HCM,"Khách doanh nghiệp VIP yêu cầu gấp máy in công nghiệp tốc độ cao, cho đoàn công tác chuẩn bị lên đường",High,Processing
+78,Ngô Thanh Thảo,"Budget order: 11 screen protectors, cheapest slow delivery option whenever available",Low,Processing
+79,Võ Thị Ngọc,"No rush small purchase: 2 cable organizer clips, standard economy mail",Low,Pending
+80,Huỳnh Tấn Phát,"Mua 1 bọc dây sạc chống gãy, mua để dùng dần, gửi bưu điện tiết kiệm",Low,Pending
+81,Lê Hoàng Nam,"Đặt mua 2 loa Bluetooth để bàn, giao hàng tiêu chuẩn bình thường",Medium,Processing
+82,Lý Mỹ Linh,"Đặt lẻ 1 đầu đọc thẻ nhớ USB giá rẻ, khi nào tiện giao cũng được, không gấp gáp",Low,Processing
+83,Sarah Nguyen,"Đơn mua sắm định kỳ 3 màn hình máy tính 24 inch, giao trong tuần này giờ hành chính",Medium,Completed
+84,Emily Le,"Đơn phụ kiện giá rẻ: 1 tấm dán bảo vệ bàn di chuột, chọn phương thức vận chuyển rẻ nhất",Low,Processing
+85,Văn phòng Luật Tân Tiến,"Cần mua 2 đế tản nhiệt laptop, giao trong tuần này giờ hành chính",Medium,Processing
+86,John Smith,Giao hàng tiêu chuẩn 2 đến 3 ngày,Medium,Completed
+87,Ngân hàng ACB - CN HCM,Urgent order: express same-day delivery 8 server power units for VIP corporate client,High,Completed
+88,Phan Gia Huy,"Mua thêm 1 bọc dây sạc chống gãy, không vội nhận hàng, giao tiết kiệm trong 1 tuần",Low,Processing
+89,Dương Hải Yến,"Đơn phụ kiện giá rẻ: 10 bút bi văn phòng và sổ tay nhỏ, giao chậm không gấp",Low,Completed
+90,Emily Le,"No rush small purchase: 20 cable organizer clips, standard economy mail",Low,Processing
+91,Dương Hải Yến,"Economy shipping small accessories: 15 screen protectors, no hurry at all",Low,Completed
+92,Ngô Thanh Thảo,"Economy shipping small accessories: 20 screen protectors, no hurry at all",Low,Processing
+93,Tạ Quang Vinh,"Mua 1 miếng lót chuột cỡ nhỏ giá rẻ, không vội nhận hàng, giao tiết kiệm trong 1 tuần",Low,Pending
+94,Hoàng Đức Thắng,Đặt ổ cứng SSD giao bình thường,Medium,Completed
+95,Phạm Quốc Bảo,"Đặt hàng bình thường 2 ổ cứng SSD 1TB, giao hàng bình thường về địa chỉ công ty",Medium,Completed
+96,John Smith,"Đặt mua 1 bàn nâng hạ thông minh, vận chuyển tiêu chuẩn toàn quốc 2-4 ngày",Medium,Completed
+97,Phạm Quốc Bảo,"Mua 1 micro thu âm podcast, giao giờ hành chính trong tuần này",Medium,Processing
+98,Công ty Logistics Đại Dương,"Đơn hàng khẩn cấp: 50 tai nghe tổng đài chống ồn, để xử lý sự cố hệ thống đang gián đoạn",High,Completed
+99,Hệ thống Siêu thị An Phát,"Giao hỏa tốc 20 bộ máy tính văn phòng, rất gấp, ưu tiên xử lý ngay lập tức",High,Completed
+100,Công ty Cơ khí Hòa Phát,"Cần giao gấp ngay 15 máy quét mã vạch, để xử lý sự cố hệ thống đang gián đoạn",High,Processing
+101,Trịnh Công Sơn,"Đặt mua 2 sợi dây cáp sạc USB-C dự phòng, mua để dùng dần, gửi bưu điện tiết kiệm",Low,Completed
+102,Công ty Kế toán Minh Tâm,"Đặt mua 3 ba lô đựng laptop, giao hàng tiêu chuẩn trong 2-3 ngày",Medium,Completed
+103,Trần Thị Lan Anh,"Normal delivery request for 15 mechanical keyboards, regular courier timeframe",Medium,Pending
+104,Võ Thị Ngọc,Mua 1 lót chuột giá rẻ giao tiết kiệm,Low,Pending
+105,Đặng Quang Huy,"Đơn hàng văn phòng gồm 1 ghế công thái học màu đen, hẹn giao vào cuối tuần này",Medium,Pending
+106,John Smith,"Mua 2 đèn LED bàn làm việc, giao hàng bình thường về địa chỉ công ty",Medium,Pending
+107,Đỗ Minh Tuấn,"Mua thêm 2 túi đựng phụ kiện cáp sạc, không cần vội, giao tuần sau cũng được",Low,Completed
+108,Huỳnh Tấn Phát,"Khách mua lẻ 2 sợi dây cáp sạc USB-C dự phòng, chọn gói giao hàng chậm tiết kiệm",Low,Completed
+109,Văn phòng Luật Tân Tiến,"Đặt mua 1 micro thu âm podcast, giao hàng bình thường về địa chỉ công ty",Medium,Processing
+110,Bùi Thị Mai,"Khách hàng cá nhân đặt 5 tai nghe chụp tai Bluetooth, giao hàng tiêu chuẩn trong 2-3 ngày",Medium,Processing
+111,Bùi Thị Mai,"Đơn mua sắm định kỳ 3 webcam Full HD họp trực tuyến, không quá gấp, giao trong 3 ngày làm việc",Medium,Pending
+112,Global Tech Solutions,"Đơn ưu tiên cao: bộ thiết bị hội nghị trực tuyến, cho phòng họp tổng giám đốc sáng mai",High,Completed
+113,Tập đoàn Minh Long,"Đơn ưu tiên cao: 10 iPad Pro, cho trung tâm dữ liệu đang cần thay gấp",High,Pending
+114,Apex Enterprise Corp,"Giao gấp trong 2 giờ máy in công nghiệp tốc độ cao, cho trung tâm dữ liệu đang cần thay gấp",High,Completed
+115,Hệ thống Siêu thị An Phát,"Cần giao gấp ngay 20 bộ máy tính văn phòng, phục vụ hội thảo quốc tế tối nay",High,Pending
+116,Hệ thống Siêu thị An Phát,"Khẩn cấp cần gửi ngay 20 bộ máy tính văn phòng, trước giờ phát sóng trực tiếp tối nay",High,Completed
+117,Nguyễn Văn Minh,"Standard order: 20 mechanical keyboards, normal delivery within 3 business days",Medium,Pending
+118,Dương Hải Yến,"Đơn nhỏ 4 viên pin tiểu AA dự phòng, không gấp, giao tiết kiệm 5-7 ngày",Low,Pending
+119,Sarah Nguyen,"Khách hàng cá nhân đặt 2 đèn LED bàn làm việc, giao hàng tiêu chuẩn trong 2-3 ngày",Medium,Completed
+120,Vũ Thu Hà,"Đơn mua sắm định kỳ 1 micro thu âm podcast, giao giờ hành chính trong tuần này",Medium,Pending
+121,Trần Thị Lan Anh,"Khách hàng cá nhân đặt 2 đèn LED bàn làm việc, hẹn giao vào cuối tuần này",Medium,Pending
+122,Công ty TNHH Sao Việt,"Khách VIP đặt gấp linh kiện thay thế dây chuyền sản xuất, cho sự kiện khai trương ngày mai",High,Processing
+123,Cao Văn Hùng,"Mua thêm 2 miếng dán trang trí mặt lưng laptop, không vội nhận hàng, giao tiết kiệm trong 1 tuần",Low,Completed
+124,Lý Mỹ Linh,"Mua 2 miếng kê cổ tay bằng mút mềm, không cần vội, giao tuần sau cũng được",Low,Processing
+125,Tập đoàn FPT,"Giao hỏa tốc 8 bộ lưu điện UPS công suất lớn, cho đoàn công tác chuẩn bị lên đường",High,Completed
+126,Emily Le,"Mua thêm 3 ốp lưng điện thoại và kính cường lực, giao chậm không gấp",Low,Completed
+127,Công ty Kế toán Minh Tâm,"Standard business order 10 home office routers, deliver within 3 to 4 working days",Medium,Pending
+128,Công ty Kế toán Minh Tâm,"Mua 3 ba lô đựng laptop, giao giờ hành chính trong tuần này",Medium,Pending
+129,Tập đoàn FPT,"Đơn ưu tiên cao: 10 laptop doanh nghiệp, gửi bù gấp do giao thiếu hàng",High,Completed
+130,Studio Phương Nam,"Đơn hàng đền bù khách VIP: 30 thiết bị phát wifi chuyên dụng, cho khách hàng VIP đã thanh toán trước",High,Processing
+131,Trần Thị Lan Anh,"Standard business order 8 surge power strips, deliver within 3 to 4 working days",Medium,Pending
+132,John Smith,"Mua 1 ghế công thái học màu đen, không quá gấp, giao trong 3 ngày làm việc",Medium,Processing
+133,Tập đoàn Minh Long,"Đơn ưu tiên cao: 10 laptop doanh nghiệp, cho đoàn công tác chuẩn bị lên đường",High,Pending
+134,Công ty Truyền thông Sáng Tạo,"Khẩn cấp cần gửi ngay 15 máy quét mã vạch, yêu cầu giao hỏa tốc nội thành",High,Processing
+135,Tập đoàn Minh Long,"Yêu cầu giao ngay trong ngày 10 laptop doanh nghiệp, trước giờ phát sóng trực tiếp tối nay",High,Completed
+136,Vũ Thu Hà,"Standard business order 12 USB hubs and stands, deliver within 3 to 4 working days",Medium,Pending
+137,Phạm Quốc Bảo,"Normal delivery request for 15 surge power strips, regular courier timeframe",Medium,Pending
+138,Emily Le,"Đơn nhỏ 2 nút che cổng USB chống bụi, chọn gói giao hàng chậm tiết kiệm",Low,Pending
+139,Sarah Nguyen,"Mua 2 ổ cứng di động 2TB, nhận hàng trong 3 đến 5 ngày tới",Medium,Pending
+140,Alex Tran,Đơn nhỏ dưới 50k giao tiết kiệm 5-7 ngày,Low,Processing
+141,Lê Hoàng Nam,"Đơn hàng tiêu chuẩn 1 ghế công thái học màu đen, nhận hàng trong 3 đến 5 ngày tới",Medium,Processing
+142,Studio Phương Nam,"Critical bulk order 7 server power units, dispatch immediately via express courier",High,Pending
+143,Cao Văn Hùng,"Đặt lẻ 1 dây đeo thẻ nhân viên và móc khóa, giá trị thấp, gửi đơn gom tiết kiệm",Low,Processing
+144,Công ty Logistics Đại Dương,Urgent order: express same-day delivery 3 industrial barcode printers for VIP corporate client,High,Completed
+145,Phạm Quốc Bảo,"Standard order: 1 wireless mice, normal delivery within 3 business days",Medium,Pending
+146,Công ty Truyền thông Sáng Tạo,"Yêu cầu giao ngay trong ngày linh kiện thay thế dây chuyền sản xuất, cho đoàn công tác chuẩn bị lên đường",High,Processing
+147,Tạ Quang Vinh,"Khách mua lẻ 1 đầu đọc thẻ nhớ USB giá rẻ, mua để dùng dần, gửi bưu điện tiết kiệm",Low,Processing
+148,Trần Thị Lan Anh,"Standard order: 6 surge power strips, normal delivery within 3 business days",Medium,Completed
+149,Công ty Truyền thông Sáng Tạo,"Cần ship hỏa tốc ổ cứng RAID cho máy chủ, cho khách hàng VIP đã thanh toán trước",High,Pending
+150,Hệ thống Siêu thị An Phát,"Yêu cầu giao ngay trong ngày máy chủ server Dell PowerEdge, phục vụ hội thảo quốc tế tối nay",High,Pending
+151,Tạ Quang Vinh,"Đơn hàng phụ kiện nhỏ: 1 giá đỡ điện thoại bằng nhựa để bàn, giao chậm không gấp",Low,Completed
+152,Phan Gia Huy,"Budget order: 2 mouse pads, cheapest slow delivery option whenever available",Low,Pending
+153,Công ty Logistics Đại Dương,Urgent order: express same-day delivery 11 server power units for VIP corporate client,High,Pending
+154,Phan Gia Huy,"Đặt lẻ 1 đầu chuyển ổ cắm du lịch, chọn phương thức vận chuyển rẻ nhất",Low,Completed
+155,Huỳnh Tấn Phát,"Khách mua lẻ 10 bút bi văn phòng và sổ tay nhỏ, đơn nhỏ không ưu tiên, giao chậm tiết kiệm",Low,Completed
+156,Nguyễn Văn Minh,"Standard business order 8 home office routers, deliver within 3 to 4 working days",Medium,Processing
+157,Lê Hoàng Nam,"Khách đặt 2 camera gia đình trong nhà, giao hàng nhanh tiêu chuẩn trong 2 ngày tới",Medium,Processing
+158,Bùi Thị Mai,"Đơn hàng tiêu chuẩn 1 máy in văn phòng HP và hộp mực, giao hàng nhanh tiêu chuẩn trong 2 ngày tới",Medium,Processing
+159,Apex Enterprise Corp,"Cần giao trước 17h hôm nay 8 bộ lưu điện UPS công suất lớn, gửi bù gấp do giao thiếu hàng",High,Completed
+160,Studio Phương Nam,"Đặt gấp 50 tai nghe tổng đài chống ồn, cho phòng họp tổng giám đốc sáng mai",High,Pending
+161,Nguyễn Văn Minh,Regular order normal delivery 3 days,Medium,Completed
+162,Dương Hải Yến,"Đặt lẻ 1 đầu chuyển ổ cắm du lịch, chọn gói giao hàng chậm tiết kiệm",Low,Pending
+163,Công ty Cơ khí Hòa Phát,"Cần giao trước 17h hôm nay 10 iPad Pro, để xử lý sự cố hệ thống đang gián đoạn",High,Processing
+164,Võ Thị Ngọc,"Economy shipping small accessories: 16 cable ties, no hurry at all",Low,Completed
+165,Công ty Kế toán Minh Tâm,"Standard business order 4 wireless printers, deliver within 3 to 4 working days",Medium,Completed
+166,Global Tech Solutions,High priority enterprise order: 15 security cameras required before tomorrow morning,High,Pending
+167,Trịnh Công Sơn,"Đơn phụ kiện giá rẻ: 1 quạt mini cầm tay USB giá rẻ, không gấp, giao tiết kiệm 5-7 ngày",Low,Completed
+168,Trịnh Công Sơn,"Mua thêm 1 hộp đựng thẻ nhớ nhỏ gọn, khi nào tiện giao cũng được, không gấp gáp",Low,Completed
+169,Trần Thị Lan Anh,"Đơn hàng tiêu chuẩn 3 bộ sạc nhanh GaN 65W, giao hàng tiêu chuẩn bình thường",Medium,Completed
+170,Dương Hải Yến,"Mua thêm 2 miếng dán trang trí mặt lưng laptop, không cần vội, giao tuần sau cũng được",Low,Completed
+171,Ngân hàng ACB - CN HCM,"Yêu cầu giao ngay trong ngày 12 máy trạm workstation, cho khách hàng VIP đã thanh toán trước",High,Processing
+172,Dương Hải Yến,"Low priority order: 20 cable organizer clips, economy shipping no rush",Low,Processing
+173,Hệ thống Siêu thị An Phát,"Khẩn cấp cần gửi ngay 30 thiết bị phát wifi chuyên dụng, phục vụ hội thảo quốc tế tối nay",High,Pending
+174,Nguyễn Văn Minh,"Cần mua 1 laptop sinh viên học lập trình, giao giờ hành chính trong tuần này",Medium,Pending
+175,Global Tech Solutions,"Khách doanh nghiệp VIP yêu cầu gấp 10 iPad Pro, cho trung tâm dữ liệu đang cần thay gấp",High,Pending
+176,Global Tech Solutions,"Giao siêu tốc 15 máy quét mã vạch, cho trung tâm dữ liệu đang cần thay gấp",High,Processing
+177,Lê Hoàng Nam,"Standard order: 15 mechanical keyboards, normal delivery within 3 business days",Medium,Completed
+178,Tạ Quang Vinh,"Khách mua lẻ 10 bút bi văn phòng và sổ tay nhỏ, không cần vội, giao tuần sau cũng được",Low,Completed
+179,Trần Thị Lan Anh,"Đặt mua 1 ghế công thái học màu đen, hẹn giao vào cuối tuần này",Medium,Pending
+180,Lý Mỹ Linh,"Budget order: 8 screen protectors, cheapest slow delivery option whenever available",Low,Processing
+181,Alex Tran,"No rush small purchase: 3 webcam privacy covers, standard economy mail",Low,Pending
+182,Studio Phương Nam,Cần ship hỏa tốc máy in ngay bây giờ,High,Pending
+183,Trịnh Công Sơn,"Đặt lẻ 3 dây rút cố định cáp mạng, không gấp, giao tiết kiệm 5-7 ngày",Low,Completed
+184,Tập đoàn FPT,"Cần giao gấp ngay điện thoại flagship tặng đối tác, cho bệnh viện dùng ngay trong chiều nay",High,Completed
+185,Bùi Thị Mai,"Đơn hàng tiêu chuẩn 2 loa Bluetooth để bàn, giao giờ hành chính trong tuần này",Medium,Pending
+186,Công ty Cơ khí Hòa Phát,"Đặt gấp 20 bộ máy tính văn phòng, cho sự kiện khai trương ngày mai",High,Completed
+187,Huỳnh Tấn Phát,"Đặt lẻ 1 bộ nút keycap trang trí bàn phím, không cần vội, giao tuần sau cũng được",Low,Pending
+188,Trịnh Công Sơn,"Đơn phụ kiện giá rẻ: 2 sợi dây cáp sạc USB-C dự phòng, không gấp, giao tiết kiệm 5-7 ngày",Low,Completed
+189,Huỳnh Tấn Phát,"Mua 3 ốp lưng điện thoại và kính cường lực, không gấp, giao tiết kiệm 5-7 ngày",Low,Pending
+190,Huỳnh Tấn Phát,Đặt sticker dán laptop giao chậm tiết kiệm,Low,Pending
+191,Sarah Nguyen,"Cần mua 1 máy pha cà phê cỡ nhỏ, hẹn giao vào cuối tuần này",Medium,Completed
+192,Lý Mỹ Linh,"Đơn phụ kiện giá rẻ: 1 đầu đọc thẻ nhớ USB giá rẻ, không gấp, giao tiết kiệm 5-7 ngày",Low,Processing
+193,Dương Hải Yến,"Đặt mua 1 bọc dây sạc chống gãy, không cần vội, giao tuần sau cũng được",Low,Pending
+194,Cao Văn Hùng,"Mua 3 ốp lưng điện thoại và kính cường lực, giá trị thấp, gửi đơn gom tiết kiệm",Low,Completed
+195,Văn phòng Luật Tân Tiến,"Đơn mua sắm định kỳ 5 tai nghe chụp tai Bluetooth, nhận hàng trong 3 đến 5 ngày tới",Medium,Completed
+196,Studio Phương Nam,"Cần giao gấp ngay ổ cứng RAID cho máy chủ, phục vụ hội thảo quốc tế tối nay",High,Processing
+197,Võ Thị Ngọc,"Mua thêm 1 bộ nút keycap trang trí bàn phím, chọn gói giao hàng chậm tiết kiệm",Low,Completed
+198,Lý Mỹ Linh,"Đơn nhỏ 2 túi đựng phụ kiện cáp sạc, chọn phương thức vận chuyển rẻ nhất",Low,Pending
+199,Công ty Truyền thông Sáng Tạo,"Giao gấp trong 2 giờ linh kiện thay thế dây chuyền sản xuất, yêu cầu giao hỏa tốc nội thành",High,Pending
+200,Hệ thống Siêu thị An Phát,"Đơn hàng đền bù khách VIP: điện thoại flagship tặng đối tác, cho sự kiện khai trương ngày mai",High,Pending
+201,Huỳnh Tấn Phát,"Khách mua lẻ 1 miếng lót chuột cỡ nhỏ giá rẻ, không gấp, giao tiết kiệm 5-7 ngày",Low,Pending
+202,Vũ Thu Hà,"Normal delivery request for 2 external SSD drives, regular courier timeframe",Medium,Processing
+203,Tập đoàn FPT,"Khách doanh nghiệp VIP yêu cầu gấp 50 tai nghe tổng đài chống ồn, phục vụ hội thảo quốc tế tối nay",High,Pending
+204,John Smith,"Đặt mua 3 màn hình máy tính 24 inch, không quá gấp, giao trong 3 ngày làm việc",Medium,Completed
+205,Phan Gia Huy,"Đơn hàng phụ kiện nhỏ: 1 giá đỡ điện thoại bằng nhựa để bàn, chọn phương thức vận chuyển rẻ nhất",Low,Completed
+206,Tập đoàn Minh Long,"Giao hỏa tốc bộ thiết bị hội nghị trực tuyến, cho khách hàng VIP đã thanh toán trước",High,Processing
+207,Bệnh viện Quốc tế Ánh Dương,"Cần ship hỏa tốc máy in công nghiệp tốc độ cao, cho phòng họp tổng giám đốc sáng mai",High,Processing
+208,Tạ Quang Vinh,"Đơn hàng phụ kiện nhỏ: 1 bọc dây sạc chống gãy, giá trị thấp, gửi đơn gom tiết kiệm",Low,Pending
+209,Tạ Quang Vinh,Low priority small accessory no rush,Low,Pending
+210,Hệ thống Siêu thị An Phát,"Yêu cầu giao ngay trong ngày 50 tai nghe tổng đài chống ồn, cho khách hàng VIP đã thanh toán trước",High,Pending
+211,Ngân hàng ACB - CN HCM,Urgent order: express same-day delivery 18 enterprise network switches for VIP corporate client,High,Completed
+212,Lê Hoàng Nam,"Đặt hàng bình thường 1 laptop sinh viên học lập trình, không quá gấp, giao trong 3 ngày làm việc",Medium,Processing
+213,Ngân hàng ACB - CN HCM,"Cần giao gấp ngay 8 bộ lưu điện UPS công suất lớn, cho đoàn công tác chuẩn bị lên đường",High,Processing
+214,Công ty Cơ khí Hòa Phát,"Giao gấp trong 2 giờ linh kiện thay thế dây chuyền sản xuất, cho đoàn công tác chuẩn bị lên đường",High,Completed
+215,Alex Tran,"Đơn hàng phụ kiện nhỏ: 1 quạt mini cầm tay USB giá rẻ, khi nào tiện giao cũng được, không gấp gáp",Low,Processing
+216,Võ Thị Ngọc,"Mua 1 quạt mini cầm tay USB giá rẻ, giá trị thấp, gửi đơn gom tiết kiệm",Low,Processing
+217,Phan Gia Huy,"Đặt lẻ 3 nhãn dán bàn phím tiếng Việt, không gấp, giao tiết kiệm 5-7 ngày",Low,Completed
+218,Công ty Kế toán Minh Tâm,"Đơn hàng văn phòng gồm 2 đế tản nhiệt laptop, không quá gấp, giao trong 3 ngày làm việc",Medium,Completed
+219,Lê Hoàng Nam,"Đặt mua 4 thanh RAM 16GB DDR4, giao hàng tiêu chuẩn bình thường",Medium,Pending
+220,Lê Hoàng Nam,"Khách đặt 1 bàn nâng hạ thông minh, không quá gấp, giao trong 3 ngày làm việc",Medium,Pending
+221,Alex Tran,"Đơn phụ kiện giá rẻ: 10 bút bi văn phòng và sổ tay nhỏ, mua để dùng dần, gửi bưu điện tiết kiệm",Low,Pending
+222,Lý Mỹ Linh,"Budget order: 5 cable ties, cheapest slow delivery option whenever available",Low,Completed
+223,Công ty TNHH Sao Việt,"Yêu cầu giao ngay trong ngày 8 bộ lưu điện UPS công suất lớn, cho đoàn công tác chuẩn bị lên đường",High,Processing
+224,Studio Phương Nam,"Cần giao gấp ngay 10 iPad Pro, yêu cầu giao hỏa tốc nội thành",High,Processing
+225,Bệnh viện Quốc tế Ánh Dương,"Giao siêu tốc 10 laptop doanh nghiệp, cho bệnh viện dùng ngay trong chiều nay",High,Completed
+226,Công ty Kế toán Minh Tâm,"Normal delivery request for 20 surge power strips, regular courier timeframe",Medium,Completed
+227,Apex Enterprise Corp,Urgent order: express same-day delivery 14 security cameras for VIP corporate client,High,Completed
+228,Tập đoàn Minh Long,Urgent order: express same-day delivery 18 industrial barcode printers for VIP corporate client,High,Pending
+229,Hệ thống Siêu thị An Phát,High priority enterprise order: 1 conference room systems required before tomorrow morning,High,Pending
+230,Phạm Quốc Bảo,"Đơn hàng tiêu chuẩn 1 ghế công thái học màu đen, giao hàng nhanh tiêu chuẩn trong 2 ngày tới",Medium,Completed
+231,Apex Enterprise Corp,"Giao siêu tốc 5 máy lọc không khí công nghiệp, cho đoàn công tác chuẩn bị lên đường",High,Pending
+232,Tập đoàn FPT,"VIP customer urgent request: 7 enterprise network switches, handle with top priority right away",High,Processing
+233,Tập đoàn FPT,Urgent order: express same-day delivery 1 enterprise network switches for VIP corporate client,High,Processing
+234,Bùi Thị Mai,"Đơn mua sắm định kỳ 5 tai nghe chụp tai Bluetooth, giao giờ hành chính trong tuần này",Medium,Processing
+235,Huỳnh Tấn Phát,"Đơn nhỏ 1 bộ nút keycap trang trí bàn phím, khi nào tiện giao cũng được, không gấp gáp",Low,Completed
+236,Emily Le,"Đơn hàng phụ kiện nhỏ: 1 bọc dây sạc chống gãy, mua để dùng dần, gửi bưu điện tiết kiệm",Low,Pending
+237,Vũ Thu Hà,"Cần mua 2 ổ cứng di động 2TB, hẹn giao vào cuối tuần này",Medium,Completed
+238,Đặng Quang Huy,"Regular customer ordered 19 wireless mice for office team, standard shipping this week",Medium,Processing
+239,Tạ Quang Vinh,"Đơn hàng phụ kiện nhỏ: 1 miếng lót chuột cỡ nhỏ giá rẻ, chọn phương thức vận chuyển rẻ nhất",Low,Completed
+240,Công ty Kế toán Minh Tâm,"Standard business order 10 wireless mice, deliver within 3 to 4 working days",Medium,Completed
+241,Bệnh viện Quốc tế Ánh Dương,"Khách doanh nghiệp VIP yêu cầu gấp 10 laptop doanh nghiệp, cho phòng họp tổng giám đốc sáng mai",High,Processing
+242,Bùi Thị Mai,"Đơn hàng văn phòng gồm 1 ghế công thái học màu đen, giao trong tuần này giờ hành chính",Medium,Pending
+243,Tập đoàn FPT,High priority enterprise order: 18 MacBook Pro laptops required before tomorrow morning,High,Processing
+244,Nguyễn Văn Minh,"Cần mua 5 tai nghe chụp tai Bluetooth, vận chuyển tiêu chuẩn toàn quốc 2-4 ngày",Medium,Processing
+245,Studio Phương Nam,"Đơn hàng khẩn cấp: 50 tai nghe tổng đài chống ồn, trước giờ phát sóng trực tiếp tối nay",High,Pending
+246,Bùi Thị Mai,"Đơn mua sắm định kỳ 3 bộ sạc nhanh GaN 65W, nhận hàng trong 3 đến 5 ngày tới",Medium,Pending
+247,Lý Mỹ Linh,"Đặt lẻ 2 miếng dán trang trí mặt lưng laptop, không cần vội, giao tuần sau cũng được",Low,Completed
+248,Công ty Logistics Đại Dương,"Đặt gấp bộ thiết bị livestream, cho bệnh viện dùng ngay trong chiều nay",High,Pending
+249,Đỗ Minh Tuấn,"Mua thêm 5 cái kẹp giữ dây điện bàn làm việc, giá trị thấp, gửi đơn gom tiết kiệm",Low,Completed
+250,Global Tech Solutions,"Khách VIP đặt gấp 5 máy lọc không khí công nghiệp, cho trung tâm dữ liệu đang cần thay gấp",High,Processing
+251,Phan Gia Huy,"Đặt mua 2 sợi dây cáp sạc USB-C dự phòng, không vội nhận hàng, giao tiết kiệm trong 1 tuần",Low,Processing
+252,Công ty TNHH Sao Việt,"Cần giao trước 17h hôm nay 5 máy lọc không khí công nghiệp, yêu cầu giao hỏa tốc nội thành",High,Pending
+253,Hệ thống Siêu thị An Phát,"Cần giao gấp ngay 8 bộ lưu điện UPS công suất lớn, cho phòng họp tổng giám đốc sáng mai",High,Pending
+254,Huỳnh Tấn Phát,"Mua thêm 1 dây đeo thẻ nhân viên và móc khóa, đơn nhỏ không ưu tiên, giao chậm tiết kiệm",Low,Processing
+255,Trịnh Công Sơn,"Mua 1 đầu chuyển ổ cắm du lịch, khi nào tiện giao cũng được, không gấp gáp",Low,Processing
+256,Công ty Kế toán Minh Tâm,"Đặt hàng bình thường 1 máy in văn phòng HP và hộp mực, giao trong tuần này giờ hành chính",Medium,Processing
+257,Nguyễn Văn Minh,"Đơn hàng văn phòng gồm 3 màn hình máy tính 24 inch, vận chuyển tiêu chuẩn toàn quốc 2-4 ngày",Medium,Processing
+258,Bùi Thị Mai,"Mua 1 bàn nâng hạ thông minh, giao hàng tiêu chuẩn bình thường",Medium,Pending
+259,Ngô Thanh Thảo,"Đặt mua 1 bộ nút keycap trang trí bàn phím, khi nào tiện giao cũng được, không gấp gáp",Low,Processing
+260,Tập đoàn FPT,"Đặt gấp máy in công nghiệp tốc độ cao, rất gấp, ưu tiên xử lý ngay lập tức",High,Completed
+261,Phan Gia Huy,"Đặt lẻ 1 bọc dây sạc chống gãy, không gấp, giao tiết kiệm 5-7 ngày",Low,Pending
+262,Hoàng Đức Thắng,"Cần mua 2 camera gia đình trong nhà, giao hàng tiêu chuẩn bình thường",Medium,Processing
+263,Global Tech Solutions,"Giao hỏa tốc 25 camera an ninh, cho bệnh viện dùng ngay trong chiều nay",High,Completed
+264,Bệnh viện Quốc tế Ánh Dương,"Đơn hàng khẩn cấp: máy chủ server Dell PowerEdge, cho đoàn công tác chuẩn bị lên đường",High,Pending
+265,Lý Mỹ Linh,"No rush small purchase: 12 keyboard stickers, standard economy mail",Low,Processing
+266,Tập đoàn Minh Long,"Đơn bảo hành đổi mới khẩn cấp 5 máy chiếu 4K, để xử lý sự cố hệ thống đang gián đoạn",High,Processing
+267,Võ Thị Ngọc,"Mua 3 nhãn dán bàn phím tiếng Việt, đơn nhỏ không ưu tiên, giao chậm tiết kiệm",Low,Processing
+268,Trịnh Công Sơn,"Đặt mua 2 miếng kê cổ tay bằng mút mềm, giá trị thấp, gửi đơn gom tiết kiệm",Low,Pending
+269,Cao Văn Hùng,"Economy shipping small accessories: 15 phone lanyards, no hurry at all",Low,Processing
+270,Bệnh viện Quốc tế Ánh Dương,"Cần giao trước 17h hôm nay 25 camera an ninh, yêu cầu giao hỏa tốc nội thành",High,Processing
+271,Lê Hoàng Nam,"Đơn hàng tiêu chuẩn 3 ba lô đựng laptop, vận chuyển tiêu chuẩn toàn quốc 2-4 ngày",Medium,Pending
+272,Dương Hải Yến,"Khách mua lẻ 1 miếng lót chuột cỡ nhỏ giá rẻ, đơn nhỏ không ưu tiên, giao chậm tiết kiệm",Low,Pending
+273,Công ty Kế toán Minh Tâm,"Đơn hàng tiêu chuẩn 2 ổ cứng di động 2TB, hẹn giao vào cuối tuần này",Medium,Pending
+274,Văn phòng Luật Tân Tiến,"Khách hàng cá nhân đặt 1 ghế công thái học màu đen, giao hàng nhanh tiêu chuẩn trong 2 ngày tới",Medium,Pending
+275,Văn phòng Luật Tân Tiến,"Đơn hàng văn phòng gồm 2 bộ phát wifi gia đình, giao trong tuần này giờ hành chính",Medium,Completed
+276,Tập đoàn FPT,"Giao hỏa tốc 10 iPad Pro, gửi bù gấp do giao thiếu hàng",High,Processing
+277,Công ty Kế toán Minh Tâm,"Đặt hàng bình thường 4 thanh RAM 16GB DDR4, giao giờ hành chính trong tuần này",Medium,Pending
+278,Hệ thống Siêu thị An Phát,"VIP customer urgent request: 9 conference room systems, handle with top priority right away",High,Completed
+279,Bệnh viện Quốc tế Ánh Dương,"Critical bulk order 19 RAID hard drives, dispatch immediately via express courier",High,Processing
+280,Bệnh viện Quốc tế Ánh Dương,"Đơn bảo hành đổi mới khẩn cấp 15 máy quét mã vạch, cho bệnh viện dùng ngay trong chiều nay",High,Pending
+281,Studio Phương Nam,"Khách VIP đặt gấp máy in công nghiệp tốc độ cao, cho khách hàng VIP đã thanh toán trước",High,Completed
+282,Đặng Quang Huy,"Mua 5 tai nghe chụp tai Bluetooth, không quá gấp, giao trong 3 ngày làm việc",Medium,Processing
+283,Công ty Cơ khí Hòa Phát,"Khách VIP đặt gấp 8 bộ lưu điện UPS công suất lớn, cho khách hàng VIP đã thanh toán trước",High,Pending
+284,Trịnh Công Sơn,"Đơn nhỏ 1 hộp đựng thẻ nhớ nhỏ gọn, chọn gói giao hàng chậm tiết kiệm",Low,Completed
+285,Đặng Quang Huy,"Khách hàng cá nhân đặt 2 loa Bluetooth để bàn, giao giờ hành chính trong tuần này",Medium,Completed
+286,Apex Enterprise Corp,"Đơn hàng đền bù khách VIP: 10 iPad Pro, rất gấp, ưu tiên xử lý ngay lập tức",High,Processing
+287,Lê Hoàng Nam,"Đơn hàng văn phòng gồm 5 chuột văn phòng Logitech, giao hàng bình thường về địa chỉ công ty",Medium,Completed
+288,Tập đoàn FPT,"Cần giao trước 17h hôm nay ổ cứng RAID cho máy chủ, rất gấp, ưu tiên xử lý ngay lập tức",High,Processing
+289,John Smith,"Khách đặt 1 máy pha cà phê cỡ nhỏ, giao giờ hành chính trong tuần này",Medium,Pending
+290,Phan Gia Huy,"Mua thêm 1 giá đỡ điện thoại bằng nhựa để bàn, mua để dùng dần, gửi bưu điện tiết kiệm",Low,Pending
+291,Hoàng Đức Thắng,"Đơn mua sắm định kỳ 1 máy đọc sách kèm bao da, giao hàng bình thường về địa chỉ công ty",Medium,Completed
+292,Nguyễn Văn Minh,"Đơn hàng văn phòng gồm 2 camera gia đình trong nhà, hẹn giao vào cuối tuần này",Medium,Pending
+293,Hoàng Đức Thắng,"Standard business order 9 wireless printers, deliver within 3 to 4 working days",Medium,Completed
+294,Công ty Logistics Đại Dương,"Đặt gấp máy chủ server Dell PowerEdge, rất gấp, ưu tiên xử lý ngay lập tức",High,Completed
+295,Bùi Thị Mai,"Đặt mua 5 chuột văn phòng Logitech, hẹn giao vào cuối tuần này",Medium,Completed
+296,Global Tech Solutions,"Critical bulk order 14 4K projectors, dispatch immediately via express courier",High,Pending
+297,Công ty Truyền thông Sáng Tạo,"Cần giao trước 17h hôm nay linh kiện thay thế dây chuyền sản xuất, cho trung tâm dữ liệu đang cần thay gấp",High,Pending
+298,Ngô Thanh Thảo,"Budget order: 15 webcam privacy covers, cheapest slow delivery option whenever available",Low,Processing
+299,Vũ Thu Hà,"Khách hàng cá nhân đặt 2 camera gia đình trong nhà, nhận hàng trong 3 đến 5 ngày tới",Medium,Completed
+300,Emily Le,"Đơn hàng phụ kiện nhỏ: 1 đầu chuyển ổ cắm du lịch, giá trị thấp, gửi đơn gom tiết kiệm",Low,Completed
+301,Emily Le,"No rush small purchase: 15 cable ties, standard economy mail",Low,Processing
+302,Võ Thị Ngọc,"Đơn hàng phụ kiện nhỏ: 2 miếng dán trang trí mặt lưng laptop, không cần vội, giao tuần sau cũng được",Low,Completed
+303,Công ty Kế toán Minh Tâm,"Standard business order 5 surge power strips, deliver within 3 to 4 working days",Medium,Pending
+304,Hệ thống Siêu thị An Phát,"Giao hỏa tốc ổ cứng RAID cho máy chủ, trước giờ phát sóng trực tiếp tối nay",High,Pending
+305,Ngân hàng ACB - CN HCM,"Đơn hàng đền bù khách VIP: bộ thiết bị hội nghị trực tuyến, cho sự kiện khai trương ngày mai",High,Completed
+306,Đỗ Minh Tuấn,"Mua thêm 4 viên pin tiểu AA dự phòng, chọn phương thức vận chuyển rẻ nhất",Low,Completed
+307,Studio Phương Nam,"Giao gấp trong 2 giờ 10 laptop doanh nghiệp, cho phòng họp tổng giám đốc sáng mai",High,Processing
+308,Vũ Thu Hà,"Đơn hàng tiêu chuẩn 4 thanh RAM 16GB DDR4, vận chuyển tiêu chuẩn toàn quốc 2-4 ngày",Medium,Processing
+309,Ngân hàng ACB - CN HCM,"Yêu cầu giao ngay trong ngày 30 thiết bị phát wifi chuyên dụng, yêu cầu giao hỏa tốc nội thành",High,Processing
+310,Đỗ Minh Tuấn,"Mua 1 bọc dây sạc chống gãy, không gấp, giao tiết kiệm 5-7 ngày",Low,Processing
+311,Công ty Kế toán Minh Tâm,"Đơn hàng văn phòng gồm 2 bàn phím cơ không dây, giao trong tuần này giờ hành chính",Medium,Processing
+312,Phan Gia Huy,"Đơn hàng phụ kiện nhỏ: 3 nhãn dán bàn phím tiếng Việt, mua để dùng dần, gửi bưu điện tiết kiệm",Low,Completed
+313,Trịnh Công Sơn,"Đặt lẻ 4 viên pin tiểu AA dự phòng, đơn nhỏ không ưu tiên, giao chậm tiết kiệm",Low,Processing
+314,Sarah Nguyen,"Đặt hàng bình thường 2 bàn phím cơ không dây, hẹn giao vào cuối tuần này",Medium,Processing
+315,Công ty Cơ khí Hòa Phát,"Đơn hàng khẩn cấp: 15 máy quét mã vạch, gửi bù gấp do giao thiếu hàng",High,Pending
+316,Ngân hàng ACB - CN HCM,"Đặt gấp 5 máy chiếu 4K, trước giờ phát sóng trực tiếp tối nay",High,Processing
+317,Vũ Thu Hà,"Normal delivery request for 9 USB hubs and stands, regular courier timeframe",Medium,Processing
+318,Tập đoàn FPT,"Critical bulk order 9 server power units, dispatch immediately via express courier",High,Processing
+319,John Smith,"Regular customer ordered 1 home office routers for office team, standard shipping this week",Medium,Pending
+320,Hệ thống Siêu thị An Phát,"Khách VIP đặt gấp linh kiện thay thế dây chuyền sản xuất, gửi bù gấp do giao thiếu hàng",High,Processing
+321,Trịnh Công Sơn,"Đơn hàng phụ kiện nhỏ: 1 bộ vệ sinh bàn phím và khăn lau màn hình, giao chậm không gấp",Low,Completed
+322,Bệnh viện Quốc tế Ánh Dương,"Đơn hàng khẩn cấp: 15 máy quét mã vạch, phục vụ hội thảo quốc tế tối nay",High,Completed
+323,Global Tech Solutions,"Critical bulk order 8 4K projectors, dispatch immediately via express courier",High,Processing
+324,Trịnh Công Sơn,"No rush small purchase: 2 USB dust plugs, standard economy mail",Low,Pending
+325,Dương Hải Yến,"Mua 10 bút bi văn phòng và sổ tay nhỏ, giá trị thấp, gửi đơn gom tiết kiệm",Low,Processing
+326,Dương Hải Yến,"Đơn hàng phụ kiện nhỏ: 10 bút bi văn phòng và sổ tay nhỏ, giá trị thấp, gửi đơn gom tiết kiệm",Low,Completed
+327,Phan Gia Huy,"Economy shipping small accessories: 17 keyboard stickers, no hurry at all",Low,Completed
+328,Ngân hàng ACB - CN HCM,"Yêu cầu giao ngay trong ngày linh kiện thay thế dây chuyền sản xuất, để xử lý sự cố hệ thống đang gián đoạn",High,Processing
+329,Global Tech Solutions,Urgent order: express same-day delivery 20 security cameras for VIP corporate client,High,Processing
+330,Lý Mỹ Linh,"Low priority order: 14 screen protectors, economy shipping no rush",Low,Pending
+331,Global Tech Solutions,"Critical bulk order 9 ergonomic office chairs, dispatch immediately via express courier",High,Pending
+332,John Smith,"Đơn mua sắm định kỳ 2 ổ cứng SSD 1TB, giao giờ hành chính trong tuần này",Medium,Processing
+333,Trịnh Công Sơn,"Budget order: 10 cable organizer clips, cheapest slow delivery option whenever available",Low,Pending
+334,Phan Gia Huy,"Đơn phụ kiện giá rẻ: 1 hộp đựng thẻ nhớ nhỏ gọn, chọn gói giao hàng chậm tiết kiệm",Low,Processing
+335,Đặng Quang Huy,"Khách đặt 1 bàn nâng hạ thông minh, giao giờ hành chính trong tuần này",Medium,Pending
+336,Trịnh Công Sơn,"Khách mua lẻ 1 dây đeo thẻ nhân viên và móc khóa, giá trị thấp, gửi đơn gom tiết kiệm",Low,Processing
+337,Tập đoàn Minh Long,"Cần giao trước 17h hôm nay 10 iPad Pro, phục vụ hội thảo quốc tế tối nay",High,Processing
+338,Trịnh Công Sơn,"Budget order: 13 webcam privacy covers, cheapest slow delivery option whenever available",Low,Processing
+339,Tập đoàn FPT,"Giao siêu tốc 10 iPad Pro, cho phòng họp tổng giám đốc sáng mai",High,Completed
+340,Ngô Thanh Thảo,"Đặt mua 2 nút che cổng USB chống bụi, khi nào tiện giao cũng được, không gấp gáp",Low,Pending
+341,Đỗ Minh Tuấn,"No rush small purchase: 12 USB dust plugs, standard economy mail",Low,Pending
+342,Võ Thị Ngọc,"Đơn phụ kiện giá rẻ: 2 móc treo tai nghe dán cạnh bàn, đơn nhỏ không ưu tiên, giao chậm tiết kiệm",Low,Pending
+343,Công ty TNHH Sao Việt,"Khẩn cấp cần gửi ngay 30 thiết bị phát wifi chuyên dụng, cho đoàn công tác chuẩn bị lên đường",High,Completed
+344,Trần Thị Lan Anh,"Standard order: 6 external SSD drives, normal delivery within 3 business days",Medium,Pending
+345,Trịnh Công Sơn,"Đặt mua 1 bọc dây sạc chống gãy, chọn phương thức vận chuyển rẻ nhất",Low,Pending
+346,Lê Hoàng Nam,"Khách hàng cá nhân đặt 3 ba lô đựng laptop, giao giờ hành chính trong tuần này",Medium,Pending
+347,Tập đoàn Minh Long,"Yêu cầu giao ngay trong ngày 15 máy quét mã vạch, trước giờ phát sóng trực tiếp tối nay",High,Pending
+348,Văn phòng Luật Tân Tiến,"Regular customer ordered 8 wireless mice for office team, standard shipping this week",Medium,Pending
+349,Emily Le,"Đặt lẻ 1 đầu chuyển ổ cắm du lịch, không vội nhận hàng, giao tiết kiệm trong 1 tuần",Low,Completed
+350,Phạm Quốc Bảo,"Khách đặt 2 camera gia đình trong nhà, nhận hàng trong 3 đến 5 ngày tới",Medium,Pending
+351,Huỳnh Tấn Phát,"Mua 1 tấm dán bảo vệ bàn di chuột, chọn phương thức vận chuyển rẻ nhất",Low,Processing
+352,Alex Tran,"Đơn hàng phụ kiện nhỏ: 1 bộ nút keycap trang trí bàn phím, chọn phương thức vận chuyển rẻ nhất",Low,Completed
+353,Công ty Cơ khí Hòa Phát,"Khách doanh nghiệp VIP yêu cầu gấp 15 màn hình đồ họa, yêu cầu giao hỏa tốc nội thành",High,Processing
+354,Alex Tran,"Đơn hàng phụ kiện nhỏ: 3 ốp lưng điện thoại và kính cường lực, đơn nhỏ không ưu tiên, giao chậm tiết kiệm",Low,Completed
+355,Ngân hàng ACB - CN HCM,"Yêu cầu giao ngay trong ngày 20 bộ máy tính văn phòng, trước giờ phát sóng trực tiếp tối nay",High,Processing
+356,Hệ thống Siêu thị An Phát,Urgent order: express same-day delivery 13 RAID hard drives for VIP corporate client,High,Processing
+357,Võ Thị Ngọc,"Economy shipping small accessories: 1 cable organizer clips, no hurry at all",Low,Processing
+358,Trần Thị Lan Anh,"Mua 1 bảng vẽ điện tử, vận chuyển tiêu chuẩn toàn quốc 2-4 ngày",Medium,Completed
+359,Cao Văn Hùng,"Đơn hàng phụ kiện nhỏ: 1 bộ tua vít mini mở ốc điện thoại, chọn phương thức vận chuyển rẻ nhất",Low,Pending
+360,Văn phòng Luật Tân Tiến,Đặt mua tai nghe Bluetooth không quá gấp,Medium,Completed
+361,Đỗ Minh Tuấn,"Economy shipping small accessories: 20 USB dust plugs, no hurry at all",Low,Processing
+362,Tạ Quang Vinh,"Khách mua lẻ 1 giá đỡ điện thoại bằng nhựa để bàn, chọn phương thức vận chuyển rẻ nhất",Low,Pending
+363,Công ty TNHH Sao Việt,"Emergency replacement server power units needed immediately, priority express shipping today",High,Processing
+364,Đặng Quang Huy,"Đặt mua 3 màn hình máy tính 24 inch, giao hàng bình thường về địa chỉ công ty",Medium,Processing
+365,Studio Phương Nam,"Khẩn cấp cần gửi ngay bộ thiết bị livestream, để xử lý sự cố hệ thống đang gián đoạn",High,Processing
+366,Tạ Quang Vinh,"Khách mua lẻ 10 bút bi văn phòng và sổ tay nhỏ, không gấp, giao tiết kiệm 5-7 ngày",Low,Completed
+367,Ngân hàng ACB - CN HCM,"Đơn hàng đền bù khách VIP: 25 camera an ninh, cho phòng họp tổng giám đốc sáng mai",High,Processing
+368,Vũ Thu Hà,"Khách hàng cá nhân đặt 1 micro thu âm podcast, vận chuyển tiêu chuẩn toàn quốc 2-4 ngày",Medium,Pending
+369,Trịnh Công Sơn,"Đặt mua 1 bọc dây sạc chống gãy, đơn nhỏ không ưu tiên, giao chậm tiết kiệm",Low,Pending
+370,Trần Thị Lan Anh,"Mua 1 bảng vẽ điện tử, giao hàng bình thường về địa chỉ công ty",Medium,Pending
+371,Emily Le,"Đơn nhỏ 4 viên pin tiểu AA dự phòng, giao chậm không gấp",Low,Pending
+372,Trịnh Công Sơn,"Đơn phụ kiện giá rẻ: 1 tấm dán bảo vệ bàn di chuột, giá trị thấp, gửi đơn gom tiết kiệm",Low,Completed
+373,Apex Enterprise Corp,"Cần ship hỏa tốc 15 màn hình đồ họa, phục vụ hội thảo quốc tế tối nay",High,Pending
+374,Bùi Thị Mai,"Regular customer ordered 3 office monitors for office team, standard shipping this week",Medium,Pending
+375,Sarah Nguyen,"Đơn mua sắm định kỳ 2 đèn LED bàn làm việc, vận chuyển tiêu chuẩn toàn quốc 2-4 ngày",Medium,Pending
+376,Apex Enterprise Corp,"Đơn hàng khẩn cấp: bộ thiết bị hội nghị trực tuyến, trước giờ phát sóng trực tiếp tối nay",High,Pending
+377,Trịnh Công Sơn,"Đơn nhỏ 1 đầu đọc thẻ nhớ USB giá rẻ, giá trị thấp, gửi đơn gom tiết kiệm",Low,Pending
+378,Văn phòng Luật Tân Tiến,"Khách hàng cá nhân đặt 2 ổ cứng di động 2TB, giao giờ hành chính trong tuần này",Medium,Completed
+379,Studio Phương Nam,"Khẩn cấp cần gửi ngay 10 laptop doanh nghiệp, yêu cầu giao hỏa tốc nội thành",High,Completed
+380,Lý Mỹ Linh,"Đặt lẻ 1 bọc dây sạc chống gãy, chọn phương thức vận chuyển rẻ nhất",Low,Pending
+381,Emily Le,"Đơn hàng phụ kiện nhỏ: 5 cái kẹp giữ dây điện bàn làm việc, đơn nhỏ không ưu tiên, giao chậm tiết kiệm",Low,Processing
+382,Bệnh viện Quốc tế Ánh Dương,"Đơn hàng đền bù khách VIP: 5 máy chiếu 4K, cho bệnh viện dùng ngay trong chiều nay",High,Processing
+383,Công ty Logistics Đại Dương,"Emergency replacement conference room systems needed immediately, priority express shipping today",High,Processing
+384,Văn phòng Luật Tân Tiến,"Cần mua 1 máy pha cà phê cỡ nhỏ, giao hàng tiêu chuẩn bình thường",Medium,Pending
+385,Hệ thống Siêu thị An Phát,"Yêu cầu giao ngay trong ngày 50 tai nghe tổng đài chống ồn, phục vụ hội thảo quốc tế tối nay",High,Completed
+386,Đặng Quang Huy,"Đặt hàng bình thường 5 chuột văn phòng Logitech, giao trong tuần này giờ hành chính",Medium,Completed
+387,Global Tech Solutions,"Giao hỏa tốc 12 máy trạm workstation, cho đoàn công tác chuẩn bị lên đường",High,Pending
+388,Bùi Thị Mai,"Đặt hàng bình thường 2 bàn phím cơ không dây, vận chuyển tiêu chuẩn toàn quốc 2-4 ngày",Medium,Completed
+389,Lê Hoàng Nam,"Đơn mua sắm định kỳ 1 bàn nâng hạ thông minh, giao trong tuần này giờ hành chính",Medium,Completed
+390,Hoàng Đức Thắng,"Regular customer ordered 17 home office routers for office team, standard shipping this week",Medium,Pending
+391,Tập đoàn Minh Long,"Đơn hàng đền bù khách VIP: 5 máy lọc không khí công nghiệp, cho phòng họp tổng giám đốc sáng mai",High,Pending
+392,Đặng Quang Huy,"Đơn hàng tiêu chuẩn 3 bộ sạc nhanh GaN 65W, hẹn giao vào cuối tuần này",Medium,Completed
+393,Vũ Thu Hà,"Đơn mua sắm định kỳ 2 đèn LED bàn làm việc, giao hàng tiêu chuẩn trong 2-3 ngày",Medium,Processing
+394,Công ty Kế toán Minh Tâm,"Đơn mua sắm định kỳ 2 đèn LED bàn làm việc, giao hàng tiêu chuẩn bình thường",Medium,Pending
+395,Trịnh Công Sơn,"Budget order: 14 cleaning cloths, cheapest slow delivery option whenever available",Low,Completed
+396,Bệnh viện Quốc tế Ánh Dương,"Giao siêu tốc máy chủ server Dell PowerEdge, cho trung tâm dữ liệu đang cần thay gấp",High,Completed
+397,Trần Thị Lan Anh,"Đặt hàng bình thường 2 ổ cứng di động 2TB, vận chuyển tiêu chuẩn toàn quốc 2-4 ngày",Medium,Completed
+398,Lê Hoàng Nam,"Standard business order 11 webcam kits, deliver within 3 to 4 working days",Medium,Processing
+399,Tập đoàn Minh Long,High priority enterprise order: 12 conference room systems required before tomorrow morning,High,Completed
+400,Tập đoàn FPT,"Khẩn cấp cần gửi ngay 15 máy quét mã vạch, cho bệnh viện dùng ngay trong chiều nay",High,Processing
+401,Trịnh Công Sơn,"Khách mua lẻ 4 viên pin tiểu AA dự phòng, giá trị thấp, gửi đơn gom tiết kiệm",Low,Pending
+402,Đỗ Minh Tuấn,"Đơn nhỏ 2 móc treo tai nghe dán cạnh bàn, chọn gói giao hàng chậm tiết kiệm",Low,Processing
+403,Apex Enterprise Corp,"VIP customer urgent request: 6 ergonomic office chairs, handle with top priority right away",High,Processing
+404,Bùi Thị Mai,"Regular customer ordered 18 mechanical keyboards for office team, standard shipping this week",Medium,Completed
+405,Đỗ Minh Tuấn,"Mua 2 túi đựng phụ kiện cáp sạc, không vội nhận hàng, giao tiết kiệm trong 1 tuần",Low,Completed
+406,Alex Tran,"Mua 2 túi đựng phụ kiện cáp sạc, giao chậm không gấp",Low,Pending
+407,Huỳnh Tấn Phát,"Economy shipping small accessories: 11 screen protectors, no hurry at all",Low,Pending
+408,Lê Hoàng Nam,"Đặt hàng bình thường 2 camera gia đình trong nhà, giao hàng tiêu chuẩn bình thường",Medium,Pending
+409,Dương Hải Yến,"Đặt lẻ 1 hộp đựng thẻ nhớ nhỏ gọn, giá trị thấp, gửi đơn gom tiết kiệm",Low,Processing
+410,Sarah Nguyen,"Standard business order 2 external SSD drives, deliver within 3 to 4 working days",Medium,Pending
+411,Tập đoàn Minh Long,"Yêu cầu giao ngay trong ngày 5 máy lọc không khí công nghiệp, cho trung tâm dữ liệu đang cần thay gấp",High,Processing
+412,Tập đoàn Minh Long,Hỏa tốc 5 màn hình cho sự kiện tối nay,High,Pending
+413,Apex Enterprise Corp,"Đơn bảo hành đổi mới khẩn cấp máy in công nghiệp tốc độ cao, cho bệnh viện dùng ngay trong chiều nay",High,Processing
+414,Ngân hàng ACB - CN HCM,"Đơn hàng đền bù khách VIP: 10 laptop doanh nghiệp, cho phòng họp tổng giám đốc sáng mai",High,Completed
+415,Vũ Thu Hà,"Đặt hàng bình thường 1 máy pha cà phê cỡ nhỏ, giao hàng tiêu chuẩn bình thường",Medium,Completed
+416,Vũ Thu Hà,"Đặt hàng bình thường 2 đế tản nhiệt laptop, giao giờ hành chính trong tuần này",Medium,Pending
+417,Phan Gia Huy,"Đơn hàng phụ kiện nhỏ: 2 móc treo tai nghe dán cạnh bàn, không gấp, giao tiết kiệm 5-7 ngày",Low,Completed
+418,Đặng Quang Huy,"Đơn mua sắm định kỳ 3 màn hình máy tính 24 inch, vận chuyển tiêu chuẩn toàn quốc 2-4 ngày",Medium,Processing
+419,Lý Mỹ Linh,"Đặt mua 2 móc treo tai nghe dán cạnh bàn, không cần vội, giao tuần sau cũng được",Low,Processing
+420,Apex Enterprise Corp,"Khách VIP đặt gấp 50 tai nghe tổng đài chống ồn, yêu cầu giao hỏa tốc nội thành",High,Processing
+421,Alex Tran,"Mua thêm 1 đầu chuyển ổ cắm du lịch, đơn nhỏ không ưu tiên, giao chậm tiết kiệm",Low,Pending
+422,Lê Hoàng Nam,"Đơn mua sắm định kỳ 2 bàn phím cơ không dây, giao trong tuần này giờ hành chính",Medium,Completed
+423,Công ty Kế toán Minh Tâm,"Khách đặt 1 máy in văn phòng HP và hộp mực, không quá gấp, giao trong 3 ngày làm việc",Medium,Pending
+424,Vũ Thu Hà,"Mua 1 máy in văn phòng HP và hộp mực, giao trong tuần này giờ hành chính",Medium,Processing
+425,Trần Thị Lan Anh,"Đơn mua sắm định kỳ 2 đế tản nhiệt laptop, giao hàng nhanh tiêu chuẩn trong 2 ngày tới",Medium,Processing
+426,Apex Enterprise Corp,"Giao hỏa tốc 20 máy tính tiền POS, cho bệnh viện dùng ngay trong chiều nay",High,Processing
+427,Bùi Thị Mai,"Khách đặt 1 máy đọc sách kèm bao da, không quá gấp, giao trong 3 ngày làm việc",Medium,Processing
+428,Đỗ Minh Tuấn,"Khách mua lẻ 3 ốp lưng điện thoại và kính cường lực, chọn phương thức vận chuyển rẻ nhất",Low,Completed
+429,Apex Enterprise Corp,"VIP customer urgent request: 12 conference room systems, handle with top priority right away",High,Pending
+430,Công ty Cơ khí Hòa Phát,"Emergency replacement ergonomic office chairs needed immediately, priority express shipping today",High,Processing
+431,Tập đoàn FPT,"VIP customer urgent request: 15 ergonomic office chairs, handle with top priority right away",High,Processing
+432,Hệ thống Siêu thị An Phát,Urgent order: express same-day delivery 6 RAID hard drives for VIP corporate client,High,Completed
+433,Cao Văn Hùng,"Đơn phụ kiện giá rẻ: 1 bộ tua vít mini mở ốc điện thoại, giá trị thấp, gửi đơn gom tiết kiệm",Low,Completed
+434,Phan Gia Huy,Mua bộ vệ sinh màn hình không cần gấp,Low,Completed
+435,Công ty TNHH Sao Việt,"Cần giao trước 17h hôm nay 5 máy chiếu 4K, để xử lý sự cố hệ thống đang gián đoạn",High,Completed
+436,Nguyễn Văn Minh,"Khách đặt 1 micro thu âm podcast, giao hàng tiêu chuẩn trong 2-3 ngày",Medium,Processing
+437,Apex Enterprise Corp,"Cần ship hỏa tốc 10 iPad Pro, cho trung tâm dữ liệu đang cần thay gấp",High,Completed
+438,Emily Le,"Budget order: 2 screen protectors, cheapest slow delivery option whenever available",Low,Completed
+439,Dương Hải Yến,"Mua thêm 1 đầu chuyển ổ cắm du lịch, không cần vội, giao tuần sau cũng được",Low,Pending
+440,Emily Le,"Khách mua lẻ 1 quạt mini cầm tay USB giá rẻ, không gấp, giao tiết kiệm 5-7 ngày",Low,Pending
+441,Công ty Kế toán Minh Tâm,"Khách đặt 2 đế tản nhiệt laptop, hẹn giao vào cuối tuần này",Medium,Pending
+442,Văn phòng Luật Tân Tiến,"Normal delivery request for 1 mechanical keyboards, regular courier timeframe",Medium,Completed
+443,Dương Hải Yến,"Low priority order: 8 keyboard stickers, economy shipping no rush",Low,Pending
+444,Nguyễn Văn Minh,"Đơn hàng tiêu chuẩn 5 chuột văn phòng Logitech, giao hàng nhanh tiêu chuẩn trong 2 ngày tới",Medium,Pending
+445,Văn phòng Luật Tân Tiến,"Mua 1 máy đọc sách kèm bao da, giao giờ hành chính trong tuần này",Medium,Completed
+446,Vũ Thu Hà,"Normal delivery request for 1 laptop backpacks, regular courier timeframe",Medium,Completed
+447,Trịnh Công Sơn,"Mua 2 sợi dây cáp sạc USB-C dự phòng, không cần vội, giao tuần sau cũng được",Low,Completed
+448,Vũ Thu Hà,"Đặt hàng bình thường 2 ổ cứng SSD 1TB, không quá gấp, giao trong 3 ngày làm việc",Medium,Completed
+449,Dương Hải Yến,"Mua 1 đầu đọc thẻ nhớ USB giá rẻ, chọn gói giao hàng chậm tiết kiệm",Low,Completed
+450,Studio Phương Nam,Urgent order: express same-day delivery 8 conference room systems for VIP corporate client,High,Completed
+451,Huỳnh Tấn Phát,Economy slow shipping no hurry,Low,Completed
+452,Apex Enterprise Corp,"Đặt gấp linh kiện thay thế dây chuyền sản xuất, trước giờ phát sóng trực tiếp tối nay",High,Pending
+453,Ngô Thanh Thảo,"Mua 1 tấm dán bảo vệ bàn di chuột, mua để dùng dần, gửi bưu điện tiết kiệm",Low,Processing
+454,Lê Hoàng Nam,"Mua 2 loa Bluetooth để bàn, không quá gấp, giao trong 3 ngày làm việc",Medium,Completed
+455,Huỳnh Tấn Phát,Đặt ốp lưng điện thoại không gấp,Low,Pending
+456,Bùi Thị Mai,"Đặt mua 4 ổ cắm điện chống sét, giao hàng tiêu chuẩn bình thường",Medium,Pending
+457,Vũ Thu Hà,"Regular customer ordered 14 mechanical keyboards for office team, standard shipping this week",Medium,Completed
+458,Sarah Nguyen,"Standard order: 18 surge power strips, normal delivery within 3 business days",Medium,Completed
+459,Công ty Truyền thông Sáng Tạo,"Cần giao gấp ngay 20 máy tính tiền POS, cho phòng họp tổng giám đốc sáng mai",High,Processing
+460,Văn phòng Luật Tân Tiến,"Đặt mua 2 bàn phím cơ không dây, hẹn giao vào cuối tuần này",Medium,Pending
+461,Cao Văn Hùng,"Đơn nhỏ 1 bộ tua vít mini mở ốc điện thoại, giao chậm không gấp",Low,Processing
+462,Ngân hàng ACB - CN HCM,Đơn hàng rất gấp cần xử lý ưu tiên cao nhất,High,Processing
+463,Sarah Nguyen,"Đơn hàng văn phòng gồm 1 bàn nâng hạ thông minh, giao hàng tiêu chuẩn trong 2-3 ngày",Medium,Pending
+464,Tập đoàn FPT,"Khẩn cấp cần gửi ngay máy in công nghiệp tốc độ cao, gửi bù gấp do giao thiếu hàng",High,Pending
+465,Lê Hoàng Nam,"Mua 3 bộ sạc nhanh GaN 65W, nhận hàng trong 3 đến 5 ngày tới",Medium,Pending
+466,Ngân hàng ACB - CN HCM,"Khách VIP đặt gấp 25 camera an ninh, cho khách hàng VIP đã thanh toán trước",High,Completed
+467,Đỗ Minh Tuấn,"Economy shipping small accessories: 4 mouse pads, no hurry at all",Low,Completed
+468,Apex Enterprise Corp,Urgent order: express same-day delivery 4 medical tablets for VIP corporate client,High,Processing
+469,Trần Thị Lan Anh,"Cần mua 1 ghế công thái học màu đen, giao giờ hành chính trong tuần này",Medium,Processing
+470,Bùi Thị Mai,"Cần mua 1 bàn nâng hạ thông minh, hẹn giao vào cuối tuần này",Medium,Pending
+471,Apex Enterprise Corp,"Giao gấp trong 2 giờ ổ cứng RAID cho máy chủ, cho bệnh viện dùng ngay trong chiều nay",High,Processing
+472,Văn phòng Luật Tân Tiến,"Standard order: 9 wireless mice, normal delivery within 3 business days",Medium,Processing
+473,Hoàng Đức Thắng,"Mua 2 loa Bluetooth để bàn, nhận hàng trong 3 đến 5 ngày tới",Medium,Completed
+474,Hệ thống Siêu thị An Phát,"Giao hỏa tốc 5 máy chiếu 4K, cho bệnh viện dùng ngay trong chiều nay",High,Completed
+475,Apex Enterprise Corp,Urgent order: express same-day delivery 13 server power units for VIP corporate client,High,Processing
+476,Công ty TNHH Sao Việt,"Giao gấp trong 2 giờ bộ thiết bị livestream, trước giờ phát sóng trực tiếp tối nay",High,Pending
+477,Đặng Quang Huy,"Đặt mua 3 bộ sạc nhanh GaN 65W, giao hàng tiêu chuẩn trong 2-3 ngày",Medium,Processing
+478,Alex Tran,"Đơn phụ kiện giá rẻ: 1 bộ tua vít mini mở ốc điện thoại, không vội nhận hàng, giao tiết kiệm trong 1 tuần",Low,Completed
+479,Đặng Quang Huy,"Khách hàng cá nhân đặt 2 bộ phát wifi gia đình, nhận hàng trong 3 đến 5 ngày tới",Medium,Pending
+480,Apex Enterprise Corp,"Đơn bảo hành đổi mới khẩn cấp 12 máy trạm workstation, rất gấp, ưu tiên xử lý ngay lập tức",High,Completed
+481,Dương Hải Yến,"Đơn phụ kiện giá rẻ: 2 miếng kê cổ tay bằng mút mềm, giá trị thấp, gửi đơn gom tiết kiệm",Low,Completed
+482,Võ Thị Ngọc,"Đặt mua 1 bộ nút keycap trang trí bàn phím, không cần vội, giao tuần sau cũng được",Low,Processing
+483,Phạm Quốc Bảo,"Đặt mua 2 đế tản nhiệt laptop, giao hàng bình thường về địa chỉ công ty",Medium,Processing
+484,Công ty Truyền thông Sáng Tạo,"Giao hỏa tốc 5 máy lọc không khí công nghiệp, cho khách hàng VIP đã thanh toán trước",High,Completed
+485,Trần Thị Lan Anh,"Đặt hàng bình thường 1 bàn nâng hạ thông minh, giao giờ hành chính trong tuần này",Medium,Processing
+486,Cao Văn Hùng,"Đặt lẻ 1 bọc dây sạc chống gãy, không cần vội, giao tuần sau cũng được",Low,Processing
+487,Hệ thống Siêu thị An Phát,"Khách VIP đặt gấp 10 laptop doanh nghiệp, yêu cầu giao hỏa tốc nội thành",High,Processing
+488,Trần Thị Lan Anh,"Đặt mua 1 máy pha cà phê cỡ nhỏ, nhận hàng trong 3 đến 5 ngày tới",Medium,Processing
+489,Apex Enterprise Corp,"Cần giao trước 17h hôm nay bộ thiết bị livestream, phục vụ hội thảo quốc tế tối nay",High,Completed
+490,Phan Gia Huy,"Economy shipping small accessories: 5 cleaning cloths, no hurry at all",Low,Completed
+491,Công ty TNHH Sao Việt,"Giao siêu tốc 10 iPad Pro, cho trung tâm dữ liệu đang cần thay gấp",High,Processing
+492,Tập đoàn FPT,"VIP customer urgent request: 15 server power units, handle with top priority right away",High,Pending
+493,Đặng Quang Huy,"Đơn hàng văn phòng gồm 2 bàn phím cơ không dây, không quá gấp, giao trong 3 ngày làm việc",Medium,Completed
+494,Cao Văn Hùng,"Khách mua lẻ 1 đầu chuyển ổ cắm du lịch, giá trị thấp, gửi đơn gom tiết kiệm",Low,Completed
+495,Huỳnh Tấn Phát,"Đơn nhỏ 2 sợi dây cáp sạc USB-C dự phòng, không vội nhận hàng, giao tiết kiệm trong 1 tuần",Low,Processing
+496,Cao Văn Hùng,"Đặt mua 1 tấm dán bảo vệ bàn di chuột, giá trị thấp, gửi đơn gom tiết kiệm",Low,Processing
+497,John Smith,"Khách đặt 2 đế tản nhiệt laptop, giao trong tuần này giờ hành chính",Medium,Completed
+498,Lê Hoàng Nam,"Đơn hàng tiêu chuẩn 1 bàn nâng hạ thông minh, vận chuyển tiêu chuẩn toàn quốc 2-4 ngày",Medium,Completed
+499,Huỳnh Tấn Phát,"Đặt lẻ 3 nhãn dán bàn phím tiếng Việt, mua để dùng dần, gửi bưu điện tiết kiệm",Low,Processing
+500,Tập đoàn FPT,High priority enterprise order: 9 medical tablets required before tomorrow morning,High,Processing
+501,Bùi Thị Mai,"Cần mua 2 loa Bluetooth để bàn, không quá gấp, giao trong 3 ngày làm việc",Medium,Pending
+502,Global Tech Solutions,"Đơn ưu tiên cao: bộ thiết bị hội nghị trực tuyến, trước giờ phát sóng trực tiếp tối nay",High,Pending
+503,Hoàng Đức Thắng,"Standard business order 20 surge power strips, deliver within 3 to 4 working days",Medium,Pending
+504,Lý Mỹ Linh,"Khách mua lẻ 2 sợi dây cáp sạc USB-C dự phòng, không cần vội, giao tuần sau cũng được",Low,Pending
+505,Bùi Thị Mai,"Regular customer ordered 7 laptop backpacks for office team, standard shipping this week",Medium,Processing
+506,Tạ Quang Vinh,"Đơn hàng phụ kiện nhỏ: 5 cái kẹp giữ dây điện bàn làm việc, không vội nhận hàng, giao tiết kiệm trong 1 tuần",Low,Completed
+507,Trần Thị Lan Anh,"Khách hàng cá nhân đặt 4 ổ cắm điện chống sét, nhận hàng trong 3 đến 5 ngày tới",Medium,Processing
+508,Emily Le,"Mua thêm 10 bút bi văn phòng và sổ tay nhỏ, không gấp, giao tiết kiệm 5-7 ngày",Low,Pending
+509,Lý Mỹ Linh,"Đơn nhỏ 3 ốp lưng điện thoại và kính cường lực, mua để dùng dần, gửi bưu điện tiết kiệm",Low,Processing
+510,Văn phòng Luật Tân Tiến,"Khách hàng cá nhân đặt 2 đế tản nhiệt laptop, giao hàng tiêu chuẩn bình thường",Medium,Processing
+511,John Smith,"Standard order: 13 webcam kits, normal delivery within 3 business days",Medium,Completed
+512,Tập đoàn FPT,"Yêu cầu giao ngay trong ngày 25 camera an ninh, cho bệnh viện dùng ngay trong chiều nay",High,Completed
+513,Tạ Quang Vinh,"Đặt lẻ 2 móc treo tai nghe dán cạnh bàn, không cần vội, giao tuần sau cũng được",Low,Pending
+514,Sarah Nguyen,"Khách hàng cá nhân đặt 1 máy in văn phòng HP và hộp mực, giao trong tuần này giờ hành chính",Medium,Processing
+515,Công ty Cơ khí Hòa Phát,"Giao siêu tốc bộ thiết bị livestream, để xử lý sự cố hệ thống đang gián đoạn",High,Processing
+516,Vũ Thu Hà,Đặt 1 bàn phím cơ giao hàng tiêu chuẩn,Medium,Pending
+517,John Smith,"Normal delivery request for 4 surge power strips, regular courier timeframe",Medium,Completed
+518,Công ty Kế toán Minh Tâm,"Đặt mua 1 máy pha cà phê cỡ nhỏ, giao giờ hành chính trong tuần này",Medium,Completed
+519,Huỳnh Tấn Phát,"Đặt lẻ 2 sợi dây cáp sạc USB-C dự phòng, giao chậm không gấp",Low,Completed
+520,Công ty Truyền thông Sáng Tạo,"Cần giao gấp ngay bộ thiết bị livestream, để xử lý sự cố hệ thống đang gián đoạn",High,Completed
+521,Công ty Truyền thông Sáng Tạo,"Đặt gấp máy in công nghiệp tốc độ cao, cho đoàn công tác chuẩn bị lên đường",High,Completed
+522,Văn phòng Luật Tân Tiến,"Regular customer ordered 3 laptop backpacks for office team, standard shipping this week",Medium,Pending
+523,Công ty Logistics Đại Dương,"Giao siêu tốc 50 tai nghe tổng đài chống ồn, cho đoàn công tác chuẩn bị lên đường",High,Completed
+524,Lý Mỹ Linh,"Đặt lẻ 5 cái kẹp giữ dây điện bàn làm việc, giá trị thấp, gửi đơn gom tiết kiệm",Low,Processing
+525,Hoàng Đức Thắng,"Đặt hàng bình thường 5 tai nghe chụp tai Bluetooth, không quá gấp, giao trong 3 ngày làm việc",Medium,Processing
+526,Đỗ Minh Tuấn,"Mua 10 bút bi văn phòng và sổ tay nhỏ, không gấp, giao tiết kiệm 5-7 ngày",Low,Pending
+527,Cao Văn Hùng,"Khách mua lẻ 2 miếng kê cổ tay bằng mút mềm, không gấp, giao tiết kiệm 5-7 ngày",Low,Completed
+528,Công ty Cơ khí Hòa Phát,Urgent order: express same-day delivery 4 MacBook Pro laptops for VIP corporate client,High,Processing
+529,Tập đoàn Minh Long,"Cần giao gấp ngay 5 máy lọc không khí công nghiệp, cho trung tâm dữ liệu đang cần thay gấp",High,Completed
+530,Hệ thống Siêu thị An Phát,"Đặt gấp 8 bộ lưu điện UPS công suất lớn, cho trung tâm dữ liệu đang cần thay gấp",High,Completed
+531,Nguyễn Văn Minh,"Regular customer ordered 10 wireless mice for office team, standard shipping this week",Medium,Completed
+532,Global Tech Solutions,"Đơn ưu tiên cao: 50 tai nghe tổng đài chống ồn, cho phòng họp tổng giám đốc sáng mai",High,Completed
+533,Huỳnh Tấn Phát,"Đơn nhỏ 1 tấm dán bảo vệ bàn di chuột, chọn phương thức vận chuyển rẻ nhất",Low,Completed
+534,Hoàng Đức Thắng,"Đơn hàng tiêu chuẩn 2 bàn phím cơ không dây, giao hàng bình thường về địa chỉ công ty",Medium,Pending
+535,Công ty Kế toán Minh Tâm,Mua 1 máy in văn phòng hẹn giao cuối tuần,Medium,Pending
+536,Tập đoàn FPT,High priority enterprise order: 10 industrial barcode printers required before tomorrow morning,High,Processing
+537,Emily Le,"No rush small purchase: 11 USB dust plugs, standard economy mail",Low,Pending
+538,Studio Phương Nam,"Cần ship hỏa tốc 10 laptop doanh nghiệp, rất gấp, ưu tiên xử lý ngay lập tức",High,Pending
+539,Đỗ Minh Tuấn,"Đơn phụ kiện giá rẻ: 2 nút che cổng USB chống bụi, đơn nhỏ không ưu tiên, giao chậm tiết kiệm",Low,Pending
+540,Công ty Logistics Đại Dương,"Đơn bảo hành đổi mới khẩn cấp bộ thiết bị hội nghị trực tuyến, yêu cầu giao hỏa tốc nội thành",High,Processing
+541,Phạm Quốc Bảo,"Khách đặt 5 tai nghe chụp tai Bluetooth, giao trong tuần này giờ hành chính",Medium,Completed
+542,Trịnh Công Sơn,"Khách mua lẻ 1 bộ tua vít mini mở ốc điện thoại, giá trị thấp, gửi đơn gom tiết kiệm",Low,Processing
+543,Ngân hàng ACB - CN HCM,Đặt gấp thiết bị mạng đang sự cố,High,Completed
+544,Công ty Cơ khí Hòa Phát,"Đặt gấp 12 máy trạm workstation, gửi bù gấp do giao thiếu hàng",High,Completed
+545,John Smith,"Mua 4 ổ cắm điện chống sét, không quá gấp, giao trong 3 ngày làm việc",Medium,Completed
+546,Đỗ Minh Tuấn,"Mua 2 móc treo tai nghe dán cạnh bàn, mua để dùng dần, gửi bưu điện tiết kiệm",Low,Completed
+547,Phan Gia Huy,"Đơn nhỏ 3 dây rút cố định cáp mạng, khi nào tiện giao cũng được, không gấp gáp",Low,Pending
+548,Công ty Cơ khí Hòa Phát,"Khách VIP đặt gấp 20 máy tính tiền POS, để xử lý sự cố hệ thống đang gián đoạn",High,Pending
+549,Văn phòng Luật Tân Tiến,"Mua 5 tai nghe chụp tai Bluetooth, nhận hàng trong 3 đến 5 ngày tới",Medium,Processing
+550,Công ty Truyền thông Sáng Tạo,"VIP customer urgent request: 16 server power units, handle with top priority right away",High,Pending
+551,Văn phòng Luật Tân Tiến,"Khách hàng cá nhân đặt 2 ổ cứng SSD 1TB, không quá gấp, giao trong 3 ngày làm việc",Medium,Completed
+552,Ngân hàng ACB - CN HCM,"Khách doanh nghiệp VIP yêu cầu gấp 30 thiết bị phát wifi chuyên dụng, yêu cầu giao hỏa tốc nội thành",High,Processing
+553,John Smith,"Khách đặt 3 ba lô đựng laptop, vận chuyển tiêu chuẩn toàn quốc 2-4 ngày",Medium,Pending
+554,Lý Mỹ Linh,"Budget order: 9 phone lanyards, cheapest slow delivery option whenever available",Low,Completed
+555,Công ty Logistics Đại Dương,"Cần giao gấp ngay bộ thiết bị livestream, yêu cầu giao hỏa tốc nội thành",High,Pending
+556,Trịnh Công Sơn,"Đặt lẻ 1 bộ tua vít mini mở ốc điện thoại, đơn nhỏ không ưu tiên, giao chậm tiết kiệm",Low,Completed
+557,Cao Văn Hùng,"No rush small purchase: 7 screen protectors, standard economy mail",Low,Processing
+558,Đặng Quang Huy,"Khách hàng cá nhân đặt 1 laptop sinh viên học lập trình, không quá gấp, giao trong 3 ngày làm việc",Medium,Completed
+559,Võ Thị Ngọc,"Đơn nhỏ 1 đầu chuyển ổ cắm du lịch, không cần vội, giao tuần sau cũng được",Low,Pending
+560,Công ty Truyền thông Sáng Tạo,"Yêu cầu giao ngay trong ngày 50 tai nghe tổng đài chống ồn, yêu cầu giao hỏa tốc nội thành",High,Processing
+561,Bệnh viện Quốc tế Ánh Dương,"Đơn ưu tiên cao: máy chủ server Dell PowerEdge, trước giờ phát sóng trực tiếp tối nay",High,Completed
+562,Phạm Quốc Bảo,"Khách hàng cá nhân đặt 1 laptop sinh viên học lập trình, hẹn giao vào cuối tuần này",Medium,Completed
+563,Trần Thị Lan Anh,"Đặt hàng bình thường 2 loa Bluetooth để bàn, nhận hàng trong 3 đến 5 ngày tới",Medium,Completed
+564,Apex Enterprise Corp,"Khách VIP đặt gấp 8 bộ lưu điện UPS công suất lớn, cho sự kiện khai trương ngày mai",High,Completed
+565,Công ty Kế toán Minh Tâm,"Cần mua 1 máy pha cà phê cỡ nhỏ, giao hàng bình thường về địa chỉ công ty",Medium,Completed
+566,Bệnh viện Quốc tế Ánh Dương,"Cần ship hỏa tốc 15 máy quét mã vạch, gửi bù gấp do giao thiếu hàng",High,Pending
+567,Ngân hàng ACB - CN HCM,"Khách doanh nghiệp VIP yêu cầu gấp bộ thiết bị livestream, cho bệnh viện dùng ngay trong chiều nay",High,Processing
+568,Lý Mỹ Linh,"No rush small purchase: 17 cleaning cloths, standard economy mail",Low,Pending
+569,Lý Mỹ Linh,"Đơn phụ kiện giá rẻ: 2 miếng kê cổ tay bằng mút mềm, khi nào tiện giao cũng được, không gấp gáp",Low,Processing
+570,Nguyễn Văn Minh,"Mua 2 ổ cứng di động 2TB, giao trong tuần này giờ hành chính",Medium,Completed
+571,Emily Le,"Đặt mua 2 nút che cổng USB chống bụi, không gấp, giao tiết kiệm 5-7 ngày",Low,Processing
+572,Emily Le,"Đặt mua 1 bộ vệ sinh bàn phím và khăn lau màn hình, giao chậm không gấp",Low,Pending
+573,Ngô Thanh Thảo,"Economy shipping small accessories: 4 phone cases, no hurry at all",Low,Completed
+574,Lý Mỹ Linh,"Budget order: 12 screen protectors, cheapest slow delivery option whenever available",Low,Processing
+575,Tập đoàn FPT,Urgent order: express same-day delivery 9 ergonomic office chairs for VIP corporate client,High,Completed
+576,Công ty Cơ khí Hòa Phát,"Giao hỏa tốc 12 máy trạm workstation, cho trung tâm dữ liệu đang cần thay gấp",High,Processing
+577,Tạ Quang Vinh,"Khách mua lẻ 2 túi đựng phụ kiện cáp sạc, giao chậm không gấp",Low,Completed
+578,Công ty Truyền thông Sáng Tạo,"Khách doanh nghiệp VIP yêu cầu gấp 20 bộ máy tính văn phòng, gửi bù gấp do giao thiếu hàng",High,Processing
+579,Bùi Thị Mai,"Đơn hàng văn phòng gồm 2 bàn phím cơ không dây, giao hàng nhanh tiêu chuẩn trong 2 ngày tới",Medium,Processing
+580,Trần Thị Lan Anh,"Đơn mua sắm định kỳ 1 máy in văn phòng HP và hộp mực, giao hàng nhanh tiêu chuẩn trong 2 ngày tới",Medium,Pending
+581,Lý Mỹ Linh,"Đơn phụ kiện giá rẻ: 5 cái kẹp giữ dây điện bàn làm việc, đơn nhỏ không ưu tiên, giao chậm tiết kiệm",Low,Completed
+582,Võ Thị Ngọc,"Low priority order: 12 screen protectors, economy shipping no rush",Low,Pending
+583,Apex Enterprise Corp,"Đơn ưu tiên cao: điện thoại flagship tặng đối tác, cho bệnh viện dùng ngay trong chiều nay",High,Pending
+584,Lý Mỹ Linh,"Đơn phụ kiện giá rẻ: 1 dây đeo thẻ nhân viên và móc khóa, giao chậm không gấp",Low,Pending
+585,Emily Le,"Đặt mua 1 giá đỡ điện thoại bằng nhựa để bàn, không vội nhận hàng, giao tiết kiệm trong 1 tuần",Low,Processing
+586,Apex Enterprise Corp,"Emergency replacement 4K projectors needed immediately, priority express shipping today",High,Processing
+587,Sarah Nguyen,"Đặt mua 3 ba lô đựng laptop, giao hàng nhanh tiêu chuẩn trong 2 ngày tới",Medium,Processing
+588,Công ty TNHH Sao Việt,"Khẩn cấp cần gửi ngay bộ thiết bị livestream, cho đoàn công tác chuẩn bị lên đường",High,Completed
+589,Sarah Nguyen,Đơn hàng bình thường giao giờ hành chính,Medium,Pending
+590,Studio Phương Nam,"VIP customer urgent request: 8 enterprise network switches, handle with top priority right away",High,Processing
+591,Ngân hàng ACB - CN HCM,"Giao hỏa tốc 5 máy chiếu 4K, phục vụ hội thảo quốc tế tối nay",High,Completed
+592,Công ty Cơ khí Hòa Phát,"Yêu cầu giao ngay trong ngày bộ thiết bị livestream, cho khách hàng VIP đã thanh toán trước",High,Processing
+593,Apex Enterprise Corp,"Đơn ưu tiên cao: máy in công nghiệp tốc độ cao, để xử lý sự cố hệ thống đang gián đoạn",High,Completed
+594,Studio Phương Nam,"Yêu cầu giao ngay trong ngày 15 máy quét mã vạch, gửi bù gấp do giao thiếu hàng",High,Completed
+595,Global Tech Solutions,"Đơn ưu tiên cao: bộ thiết bị hội nghị trực tuyến, rất gấp, ưu tiên xử lý ngay lập tức",High,Pending
+596,Hệ thống Siêu thị An Phát,"Đơn hàng khẩn cấp: 30 thiết bị phát wifi chuyên dụng, để xử lý sự cố hệ thống đang gián đoạn",High,Completed
+597,Công ty Truyền thông Sáng Tạo,"Critical bulk order 12 4K projectors, dispatch immediately via express courier",High,Processing
+598,Công ty Cơ khí Hòa Phát,Urgent order: express same-day delivery 3 4K projectors for VIP corporate client,High,Processing
+599,Global Tech Solutions,"Giao gấp trong 2 giờ bộ thiết bị hội nghị trực tuyến, gửi bù gấp do giao thiếu hàng",High,Completed
+600,Văn phòng Luật Tân Tiến,"Đơn hàng văn phòng gồm 2 ổ cứng di động 2TB, hẹn giao vào cuối tuần này",Medium,Processing
+601,Hệ thống Siêu thị An Phát,"VIP customer urgent request: 4 RAID hard drives, handle with top priority right away",High,Completed
+602,Ngô Thanh Thảo,"Đơn nhỏ 1 bộ tua vít mini mở ốc điện thoại, khi nào tiện giao cũng được, không gấp gáp",Low,Pending
+603,Đỗ Minh Tuấn,"Đơn phụ kiện giá rẻ: 2 móc treo tai nghe dán cạnh bàn, không cần vội, giao tuần sau cũng được",Low,Completed
+604,Tạ Quang Vinh,"Đơn nhỏ 1 hộp đựng thẻ nhớ nhỏ gọn, đơn nhỏ không ưu tiên, giao chậm tiết kiệm",Low,Processing
+605,John Smith,"Cần mua 2 camera gia đình trong nhà, giao hàng nhanh tiêu chuẩn trong 2 ngày tới",Medium,Completed
+606,Studio Phương Nam,"Yêu cầu giao ngay trong ngày 10 iPad Pro, cho trung tâm dữ liệu đang cần thay gấp",High,Pending
+607,Hoàng Đức Thắng,"Đặt mua 2 loa Bluetooth để bàn, giao giờ hành chính trong tuần này",Medium,Processing
+608,Bùi Thị Mai,"Cần mua 5 tai nghe chụp tai Bluetooth, giao giờ hành chính trong tuần này",Medium,Completed
+609,Công ty Kế toán Minh Tâm,"Cần mua 2 camera gia đình trong nhà, giao hàng tiêu chuẩn trong 2-3 ngày",Medium,Pending
+610,Trần Thị Lan Anh,"Đặt hàng bình thường 2 ổ cứng SSD 1TB, giao giờ hành chính trong tuần này",Medium,Pending
+611,Nguyễn Văn Minh,"Khách đặt 4 thanh RAM 16GB DDR4, vận chuyển tiêu chuẩn toàn quốc 2-4 ngày",Medium,Completed
+612,Phan Gia Huy,"Đơn phụ kiện giá rẻ: 5 cái kẹp giữ dây điện bàn làm việc, giao chậm không gấp",Low,Completed
+613,Hoàng Đức Thắng,"Normal delivery request for 19 wireless mice, regular courier timeframe",Medium,Completed
+614,Ngô Thanh Thảo,"Đơn phụ kiện giá rẻ: 1 giá đỡ điện thoại bằng nhựa để bàn, chọn phương thức vận chuyển rẻ nhất",Low,Processing
+615,Công ty Kế toán Minh Tâm,"Standard order: 14 USB hubs and stands, normal delivery within 3 business days",Medium,Completed
+616,Sarah Nguyen,"Đơn mua sắm định kỳ 1 micro thu âm podcast, giao hàng tiêu chuẩn trong 2-3 ngày",Medium,Processing
+617,Phạm Quốc Bảo,"Khách đặt 1 laptop sinh viên học lập trình, giao hàng nhanh tiêu chuẩn trong 2 ngày tới",Medium,Pending
+618,Công ty TNHH Sao Việt,"Khách VIP đặt gấp 10 iPad Pro, cho bệnh viện dùng ngay trong chiều nay",High,Processing
+619,Dương Hải Yến,"Mua thêm 1 đầu đọc thẻ nhớ USB giá rẻ, giao chậm không gấp",Low,Pending
+620,Văn phòng Luật Tân Tiến,"Standard business order 10 webcam kits, deliver within 3 to 4 working days",Medium,Completed
+621,Ngô Thanh Thảo,"Đơn phụ kiện giá rẻ: 3 dây rút cố định cáp mạng, không gấp, giao tiết kiệm 5-7 ngày",Low,Completed
+622,Hệ thống Siêu thị An Phát,"Đơn bảo hành đổi mới khẩn cấp 50 tai nghe tổng đài chống ồn, cho trung tâm dữ liệu đang cần thay gấp",High,Processing
+623,Apex Enterprise Corp,"Khách VIP đặt gấp linh kiện thay thế dây chuyền sản xuất, trước giờ phát sóng trực tiếp tối nay",High,Pending
+624,Tập đoàn FPT,"Giao gấp trong 2 giờ 15 máy quét mã vạch, để xử lý sự cố hệ thống đang gián đoạn",High,Pending
+625,Trịnh Công Sơn,"Đơn phụ kiện giá rẻ: 1 bộ tua vít mini mở ốc điện thoại, khi nào tiện giao cũng được, không gấp gáp",Low,Completed
+626,Ngô Thanh Thảo,"Đơn phụ kiện giá rẻ: 1 tấm dán bảo vệ bàn di chuột, không gấp, giao tiết kiệm 5-7 ngày",Low,Processing
+627,Huỳnh Tấn Phát,"Đặt mua 1 bộ nút keycap trang trí bàn phím, giá trị thấp, gửi đơn gom tiết kiệm",Low,Pending
+628,Công ty Kế toán Minh Tâm,Standard shipping order for office supplies,Medium,Completed
+629,Vũ Thu Hà,"Cần mua 1 bảng vẽ điện tử, giao trong tuần này giờ hành chính",Medium,Completed
+630,Emily Le,"Economy shipping small accessories: 5 screen protectors, no hurry at all",Low,Processing
+631,Emily Le,"Đơn phụ kiện giá rẻ: 1 giá đỡ điện thoại bằng nhựa để bàn, không vội nhận hàng, giao tiết kiệm trong 1 tuần",Low,Pending
+632,Lý Mỹ Linh,"Đơn hàng phụ kiện nhỏ: 1 miếng lót chuột cỡ nhỏ giá rẻ, khi nào tiện giao cũng được, không gấp gáp",Low,Pending
+633,Tập đoàn Minh Long,"Giao siêu tốc 15 màn hình đồ họa, để xử lý sự cố hệ thống đang gián đoạn",High,Completed
+634,Trịnh Công Sơn,"Đơn phụ kiện giá rẻ: 10 bút bi văn phòng và sổ tay nhỏ, giá trị thấp, gửi đơn gom tiết kiệm",Low,Processing
+635,Phạm Quốc Bảo,Mua chuột không dây giao trong 3 ngày,Medium,Processing
+636,John Smith,"Standard order: 8 mechanical keyboards, normal delivery within 3 business days",Medium,Pending
+637,John Smith,"Đặt mua 4 thanh RAM 16GB DDR4, vận chuyển tiêu chuẩn toàn quốc 2-4 ngày",Medium,Processing
+638,Studio Phương Nam,"Cần giao gấp ngay 8 bộ lưu điện UPS công suất lớn, cho khách hàng VIP đã thanh toán trước",High,Pending
+639,Đỗ Minh Tuấn,"Đặt lẻ 1 đầu đọc thẻ nhớ USB giá rẻ, giá trị thấp, gửi đơn gom tiết kiệm",Low,Completed
+640,Huỳnh Tấn Phát,"Budget order: 9 screen protectors, cheapest slow delivery option whenever available",Low,Pending
+641,Trần Thị Lan Anh,"Mua 2 đèn LED bàn làm việc, không quá gấp, giao trong 3 ngày làm việc",Medium,Completed
+642,Trần Thị Lan Anh,"Cần mua 1 micro thu âm podcast, giao trong tuần này giờ hành chính",Medium,Completed
+643,Lý Mỹ Linh,"Mua thêm 1 bộ nút keycap trang trí bàn phím, mua để dùng dần, gửi bưu điện tiết kiệm",Low,Pending
+644,Đặng Quang Huy,"Standard business order 15 mechanical keyboards, deliver within 3 to 4 working days",Medium,Completed
+645,Cao Văn Hùng,"No rush small purchase: 18 phone lanyards, standard economy mail",Low,Processing
+646,Trịnh Công Sơn,"Mua 1 bộ vệ sinh bàn phím và khăn lau màn hình, mua để dùng dần, gửi bưu điện tiết kiệm",Low,Completed
+647,Hoàng Đức Thắng,"Đặt mua 1 ghế công thái học màu đen, giao hàng nhanh tiêu chuẩn trong 2 ngày tới",Medium,Pending
+648,Võ Thị Ngọc,"Mua 1 hộp đựng thẻ nhớ nhỏ gọn, giao chậm không gấp",Low,Completed
+649,Global Tech Solutions,"Đặt gấp 20 bộ máy tính văn phòng, gửi bù gấp do giao thiếu hàng",High,Completed
+650,Apex Enterprise Corp,"Đơn hàng khẩn cấp: 25 camera an ninh, rất gấp, ưu tiên xử lý ngay lập tức",High,Completed
+651,Trần Thị Lan Anh,"Đơn hàng tiêu chuẩn 3 ba lô đựng laptop, giao hàng tiêu chuẩn bình thường",Medium,Processing
+652,Bệnh viện Quốc tế Ánh Dương,"Cần giao gấp ngay 10 laptop doanh nghiệp, cho sự kiện khai trương ngày mai",High,Processing
+653,Alex Tran,"Đơn hàng phụ kiện nhỏ: 1 bộ nút keycap trang trí bàn phím, giao chậm không gấp",Low,Pending
+654,Ngô Thanh Thảo,"Mua 3 ốp lưng điện thoại và kính cường lực, đơn nhỏ không ưu tiên, giao chậm tiết kiệm",Low,Processing
+655,Trần Thị Lan Anh,"Đặt hàng bình thường 5 chuột văn phòng Logitech, giao hàng tiêu chuẩn trong 2-3 ngày",Medium,Pending
+656,Tạ Quang Vinh,"Đơn nhỏ 1 đầu chuyển ổ cắm du lịch, giá trị thấp, gửi đơn gom tiết kiệm",Low,Pending
+657,John Smith,"Đơn hàng văn phòng gồm 1 máy đọc sách kèm bao da, nhận hàng trong 3 đến 5 ngày tới",Medium,Processing
+658,Studio Phương Nam,High priority enterprise order: 17 conference room systems required before tomorrow morning,High,Pending
+659,Nguyễn Văn Minh,"Đơn hàng văn phòng gồm 3 bộ sạc nhanh GaN 65W, giao hàng nhanh tiêu chuẩn trong 2 ngày tới",Medium,Pending
+660,Studio Phương Nam,Giao ngay trong sáng nay cho khách VIP,High,Completed
+661,Trịnh Công Sơn,"Mua thêm 2 nút che cổng USB chống bụi, đơn nhỏ không ưu tiên, giao chậm tiết kiệm",Low,Pending
+662,Tập đoàn Minh Long,"Đơn bảo hành đổi mới khẩn cấp 15 máy quét mã vạch, cho sự kiện khai trương ngày mai",High,Completed
+663,Trần Thị Lan Anh,"Đặt hàng bình thường 1 máy pha cà phê cỡ nhỏ, giao giờ hành chính trong tuần này",Medium,Pending
+664,Cao Văn Hùng,Mua dây cáp sạc gửi giao tiết kiệm,Low,Pending
+665,Dương Hải Yến,"Đơn phụ kiện giá rẻ: 1 bọc dây sạc chống gãy, đơn nhỏ không ưu tiên, giao chậm tiết kiệm",Low,Processing
+666,Công ty Kế toán Minh Tâm,"Đơn mua sắm định kỳ 4 ổ cắm điện chống sét, vận chuyển tiêu chuẩn toàn quốc 2-4 ngày",Medium,Processing
+667,Ngân hàng ACB - CN HCM,"Đơn hàng khẩn cấp: máy chủ server Dell PowerEdge, trước giờ phát sóng trực tiếp tối nay",High,Pending
+668,Tạ Quang Vinh,Phụ kiện nhỏ giao chậm tuần sau cũng được,Low,Pending
+669,Cao Văn Hùng,"Mua 2 miếng dán trang trí mặt lưng laptop, không cần vội, giao tuần sau cũng được",Low,Completed
+670,Lý Mỹ Linh,"Đơn phụ kiện giá rẻ: 2 nút che cổng USB chống bụi, khi nào tiện giao cũng được, không gấp gáp",Low,Completed
+671,Nguyễn Văn Minh,"Cần mua 4 ổ cắm điện chống sét, hẹn giao vào cuối tuần này",Medium,Pending
+672,Tập đoàn FPT,"Giao siêu tốc bộ thiết bị hội nghị trực tuyến, trước giờ phát sóng trực tiếp tối nay",High,Processing
+673,Lý Mỹ Linh,"Đơn nhỏ 3 dây rút cố định cáp mạng, giao chậm không gấp",Low,Processing
+674,Studio Phương Nam,"Giao siêu tốc bộ thiết bị hội nghị trực tuyến, cho trung tâm dữ liệu đang cần thay gấp",High,Completed
+675,Trần Thị Lan Anh,"Đơn hàng văn phòng gồm 1 micro thu âm podcast, không quá gấp, giao trong 3 ngày làm việc",Medium,Pending
+676,Ngân hàng ACB - CN HCM,"Đơn bảo hành đổi mới khẩn cấp linh kiện thay thế dây chuyền sản xuất, cho bệnh viện dùng ngay trong chiều nay",High,Pending
+677,Vũ Thu Hà,"Khách đặt 1 ghế công thái học màu đen, giao hàng bình thường về địa chỉ công ty",Medium,Pending
+678,Công ty Logistics Đại Dương,"Yêu cầu giao ngay trong ngày 15 màn hình đồ họa, trước giờ phát sóng trực tiếp tối nay",High,Processing
+679,Studio Phương Nam,"Khẩn cấp cần gửi ngay bộ thiết bị hội nghị trực tuyến, cho bệnh viện dùng ngay trong chiều nay",High,Processing
+680,Tập đoàn Minh Long,"Giao gấp trong 2 giờ 50 tai nghe tổng đài chống ồn, phục vụ hội thảo quốc tế tối nay",High,Pending
+681,Huỳnh Tấn Phát,"Đặt lẻ 1 miếng lót chuột cỡ nhỏ giá rẻ, không gấp, giao tiết kiệm 5-7 ngày",Low,Processing
+682,Tập đoàn Minh Long,"Cần giao gấp ngay 10 iPad Pro, cho khách hàng VIP đã thanh toán trước",High,Processing
+683,Công ty Logistics Đại Dương,"Yêu cầu giao ngay trong ngày 15 màn hình đồ họa, cho trung tâm dữ liệu đang cần thay gấp",High,Processing
+684,Phạm Quốc Bảo,"Đặt hàng bình thường 3 ba lô đựng laptop, vận chuyển tiêu chuẩn toàn quốc 2-4 ngày",Medium,Completed
+685,Công ty Cơ khí Hòa Phát,"Đặt gấp 25 camera an ninh, cho khách hàng VIP đã thanh toán trước",High,Processing
+686,Vũ Thu Hà,"Đơn hàng văn phòng gồm 4 thanh RAM 16GB DDR4, vận chuyển tiêu chuẩn toàn quốc 2-4 ngày",Medium,Processing
+687,Ngân hàng ACB - CN HCM,"Cần giao trước 17h hôm nay 15 màn hình đồ họa, cho bệnh viện dùng ngay trong chiều nay",High,Processing
+688,Lý Mỹ Linh,"Khách mua lẻ 1 bộ nút keycap trang trí bàn phím, giá trị thấp, gửi đơn gom tiết kiệm",Low,Completed
+689,Global Tech Solutions,"Đơn bảo hành đổi mới khẩn cấp 50 tai nghe tổng đài chống ồn, gửi bù gấp do giao thiếu hàng",High,Pending
+690,Nguyễn Văn Minh,"Đơn hàng tiêu chuẩn 3 màn hình máy tính 24 inch, vận chuyển tiêu chuẩn toàn quốc 2-4 ngày",Medium,Processing
+691,Trần Thị Lan Anh,"Đơn mua sắm định kỳ 1 máy đọc sách kèm bao da, giao hàng tiêu chuẩn trong 2-3 ngày",Medium,Pending
+692,John Smith,"Đặt mua 1 máy pha cà phê cỡ nhỏ, giao hàng tiêu chuẩn bình thường",Medium,Pending
+693,Studio Phương Nam,"Đơn hàng khẩn cấp: 50 tai nghe tổng đài chống ồn, cho phòng họp tổng giám đốc sáng mai",High,Processing
+694,Huỳnh Tấn Phát,"No rush small purchase: 18 screen protectors, standard economy mail",Low,Completed
+695,Văn phòng Luật Tân Tiến,"Standard business order 15 USB hubs and stands, deliver within 3 to 4 working days",Medium,Processing
+696,Cao Văn Hùng,"Đặt lẻ 3 dây rút cố định cáp mạng, chọn phương thức vận chuyển rẻ nhất",Low,Processing
+697,Võ Thị Ngọc,"Đặt lẻ 3 ốp lưng điện thoại và kính cường lực, giao chậm không gấp",Low,Pending
+698,Apex Enterprise Corp,"Yêu cầu giao ngay trong ngày 15 máy quét mã vạch, phục vụ hội thảo quốc tế tối nay",High,Processing
+699,Trịnh Công Sơn,"Đơn nhỏ 5 cái kẹp giữ dây điện bàn làm việc, khi nào tiện giao cũng được, không gấp gáp",Low,Completed
+700,Công ty Cơ khí Hòa Phát,"Khẩn cấp cần gửi ngay máy in công nghiệp tốc độ cao, phục vụ hội thảo quốc tế tối nay",High,Completed
+701,Tạ Quang Vinh,"Đặt mua 1 hộp đựng thẻ nhớ nhỏ gọn, chọn phương thức vận chuyển rẻ nhất",Low,Processing
+702,Đặng Quang Huy,"Đơn hàng văn phòng gồm 2 ổ cứng di động 2TB, giao hàng tiêu chuẩn bình thường",Medium,Processing
+703,Alex Tran,"Đơn nhỏ 10 bút bi văn phòng và sổ tay nhỏ, giao chậm không gấp",Low,Pending
+704,Cao Văn Hùng,"Mua thêm 1 bọc dây sạc chống gãy, khi nào tiện giao cũng được, không gấp gáp",Low,Processing
+705,Đặng Quang Huy,"Đơn hàng văn phòng gồm 4 ổ cắm điện chống sét, hẹn giao vào cuối tuần này",Medium,Processing
+706,Tạ Quang Vinh,"Budget order: 18 keyboard stickers, cheapest slow delivery option whenever available",Low,Completed
+707,Trịnh Công Sơn,"Budget order: 20 cleaning cloths, cheapest slow delivery option whenever available",Low,Pending
+708,Vũ Thu Hà,"Đặt mua 4 thanh RAM 16GB DDR4, giao giờ hành chính trong tuần này",Medium,Completed
+709,Hoàng Đức Thắng,"Regular customer ordered 11 home office routers for office team, standard shipping this week",Medium,Pending
+710,Hoàng Đức Thắng,"Đặt hàng bình thường 2 ổ cứng di động 2TB, giao hàng bình thường về địa chỉ công ty",Medium,Pending
+711,Trịnh Công Sơn,"Khách mua lẻ 2 túi đựng phụ kiện cáp sạc, chọn gói giao hàng chậm tiết kiệm",Low,Processing
+712,Trịnh Công Sơn,"Mua 1 miếng lót chuột cỡ nhỏ giá rẻ, khi nào tiện giao cũng được, không gấp gáp",Low,Completed
+713,Vũ Thu Hà,"Đặt hàng bình thường 3 ba lô đựng laptop, không quá gấp, giao trong 3 ngày làm việc",Medium,Pending
+714,Đặng Quang Huy,"Regular customer ordered 6 laptop backpacks for office team, standard shipping this week",Medium,Pending
+715,Emily Le,"Đặt lẻ 2 miếng dán trang trí mặt lưng laptop, không vội nhận hàng, giao tiết kiệm trong 1 tuần",Low,Pending
+716,Dương Hải Yến,"Đặt lẻ 1 bộ nút keycap trang trí bàn phím, không gấp, giao tiết kiệm 5-7 ngày",Low,Pending
+717,Emily Le,"Đơn phụ kiện giá rẻ: 2 sợi dây cáp sạc USB-C dự phòng, đơn nhỏ không ưu tiên, giao chậm tiết kiệm",Low,Processing
+718,Công ty Logistics Đại Dương,"Giao hỏa tốc ổ cứng RAID cho máy chủ, cho đoàn công tác chuẩn bị lên đường",High,Pending
+719,Vũ Thu Hà,"Đặt mua 1 ghế công thái học màu đen, nhận hàng trong 3 đến 5 ngày tới",Medium,Processing
+720,Phạm Quốc Bảo,"Khách đặt 1 micro thu âm podcast, không quá gấp, giao trong 3 ngày làm việc",Medium,Completed
+721,Văn phòng Luật Tân Tiến,"Standard business order 15 laptop backpacks, deliver within 3 to 4 working days",Medium,Processing
+722,Cao Văn Hùng,"Economy shipping small accessories: 3 phone lanyards, no hurry at all",Low,Completed
+723,Trịnh Công Sơn,"Đơn nhỏ 1 đầu đọc thẻ nhớ USB giá rẻ, giao chậm không gấp",Low,Processing
+724,Ngô Thanh Thảo,"Economy shipping small accessories: 2 mouse pads, no hurry at all",Low,Pending
+725,Công ty Logistics Đại Dương,"Đơn hàng đền bù khách VIP: máy chủ server Dell PowerEdge, yêu cầu giao hỏa tốc nội thành",High,Completed
+726,Công ty Truyền thông Sáng Tạo,Giao gấp 2 laptop trong hôm nay,High,Pending
+727,Văn phòng Luật Tân Tiến,"Khách hàng cá nhân đặt 2 camera gia đình trong nhà, giao hàng nhanh tiêu chuẩn trong 2 ngày tới",Medium,Completed
+728,Phạm Quốc Bảo,"Khách hàng cá nhân đặt 2 bộ phát wifi gia đình, giao hàng tiêu chuẩn trong 2-3 ngày",Medium,Completed
+729,Bệnh viện Quốc tế Ánh Dương,"Critical bulk order 5 enterprise network switches, dispatch immediately via express courier",High,Completed
+730,Lê Hoàng Nam,"Đơn mua sắm định kỳ 2 loa Bluetooth để bàn, giao trong tuần này giờ hành chính",Medium,Completed
+731,Vũ Thu Hà,"Đặt mua 2 ổ cứng di động 2TB, giao giờ hành chính trong tuần này",Medium,Completed
+732,Tập đoàn Minh Long,"Đơn hàng khẩn cấp: máy chủ server Dell PowerEdge, rất gấp, ưu tiên xử lý ngay lập tức",High,Completed
+733,Công ty Logistics Đại Dương,"Critical bulk order 19 enterprise network switches, dispatch immediately via express courier",High,Pending
+734,Trịnh Công Sơn,"Low priority order: 4 cable ties, economy shipping no rush",Low,Processing
+735,Lê Hoàng Nam,"Đặt hàng bình thường 2 bàn phím cơ không dây, nhận hàng trong 3 đến 5 ngày tới",Medium,Pending
+736,Ngân hàng ACB - CN HCM,"Giao hỏa tốc 10 laptop doanh nghiệp, gửi bù gấp do giao thiếu hàng",High,Completed
+737,Sarah Nguyen,"Regular customer ordered 5 laptop backpacks for office team, standard shipping this week",Medium,Pending
+738,Trần Thị Lan Anh,"Cần mua 4 ổ cắm điện chống sét, nhận hàng trong 3 đến 5 ngày tới",Medium,Completed
+739,Vũ Thu Hà,"Đặt mua 2 loa Bluetooth để bàn, giao trong tuần này giờ hành chính",Medium,Completed
+740,Apex Enterprise Corp,"Đơn bảo hành đổi mới khẩn cấp 5 máy lọc không khí công nghiệp, để xử lý sự cố hệ thống đang gián đoạn",High,Pending
+741,Phạm Quốc Bảo,"Đặt mua 1 laptop sinh viên học lập trình, vận chuyển tiêu chuẩn toàn quốc 2-4 ngày",Medium,Processing
+742,Nguyễn Văn Minh,"Mua 1 máy in văn phòng HP và hộp mực, giao hàng tiêu chuẩn bình thường",Medium,Processing
+743,Văn phòng Luật Tân Tiến,"Đơn hàng tiêu chuẩn 1 máy đọc sách kèm bao da, giao hàng tiêu chuẩn bình thường",Medium,Completed
+744,Lê Hoàng Nam,"Đặt mua 1 laptop sinh viên học lập trình, giao hàng nhanh tiêu chuẩn trong 2 ngày tới",Medium,Pending
+745,Studio Phương Nam,"Cần giao gấp ngay linh kiện thay thế dây chuyền sản xuất, cho sự kiện khai trương ngày mai",High,Completed
+746,Công ty Logistics Đại Dương,"Đơn hàng đền bù khách VIP: 50 tai nghe tổng đài chống ồn, cho phòng họp tổng giám đốc sáng mai",High,Processing
+747,Phạm Quốc Bảo,"Đơn hàng văn phòng gồm 1 máy đọc sách kèm bao da, vận chuyển tiêu chuẩn toàn quốc 2-4 ngày",Medium,Completed
+748,Sarah Nguyen,"Đặt mua 2 camera gia đình trong nhà, giao hàng nhanh tiêu chuẩn trong 2 ngày tới",Medium,Processing
+749,Emily Le,"Mua 1 đầu chuyển ổ cắm du lịch, đơn nhỏ không ưu tiên, giao chậm tiết kiệm",Low,Completed
+750,Công ty Kế toán Minh Tâm,"Khách hàng cá nhân đặt 1 máy đọc sách kèm bao da, nhận hàng trong 3 đến 5 ngày tới",Medium,Pending
+751,Global Tech Solutions,"Đặt gấp 50 tai nghe tổng đài chống ồn, yêu cầu giao hỏa tốc nội thành",High,Pending
+752,Văn phòng Luật Tân Tiến,"Đơn mua sắm định kỳ 1 máy pha cà phê cỡ nhỏ, giao hàng bình thường về địa chỉ công ty",Medium,Pending
+753,Cao Văn Hùng,"Đơn hàng phụ kiện nhỏ: 1 bộ vệ sinh bàn phím và khăn lau màn hình, chọn gói giao hàng chậm tiết kiệm",Low,Processing
+754,Ngân hàng ACB - CN HCM,"Giao siêu tốc 8 bộ lưu điện UPS công suất lớn, phục vụ hội thảo quốc tế tối nay",High,Completed
+755,Công ty Kế toán Minh Tâm,"Normal delivery request for 11 mechanical keyboards, regular courier timeframe",Medium,Pending
+756,Ngân hàng ACB - CN HCM,"Giao gấp trong 2 giờ máy in công nghiệp tốc độ cao, cho sự kiện khai trương ngày mai",High,Completed
+757,Nguyễn Văn Minh,"Normal delivery request for 17 webcam kits, regular courier timeframe",Medium,Pending
+758,Đặng Quang Huy,"Đơn hàng văn phòng gồm 3 webcam Full HD họp trực tuyến, không quá gấp, giao trong 3 ngày làm việc",Medium,Completed
+759,Ngô Thanh Thảo,"Đặt mua 1 bọc dây sạc chống gãy, không gấp, giao tiết kiệm 5-7 ngày",Low,Completed
+760,Global Tech Solutions,"Đơn hàng đền bù khách VIP: 25 camera an ninh, cho đoàn công tác chuẩn bị lên đường",High,Completed
+761,Hoàng Đức Thắng,"Đặt hàng bình thường 2 đèn LED bàn làm việc, giao hàng bình thường về địa chỉ công ty",Medium,Processing
+762,Trần Thị Lan Anh,"Đặt mua 2 bộ phát wifi gia đình, giao trong tuần này giờ hành chính",Medium,Pending
+763,Sarah Nguyen,"Đặt hàng bình thường 4 thanh RAM 16GB DDR4, vận chuyển tiêu chuẩn toàn quốc 2-4 ngày",Medium,Pending
+764,Ngân hàng ACB - CN HCM,"Cần ship hỏa tốc máy chủ server Dell PowerEdge, yêu cầu giao hỏa tốc nội thành",High,Completed
+765,Alex Tran,"Economy shipping small accessories: 8 phone lanyards, no hurry at all",Low,Completed
+766,Tập đoàn Minh Long,"Emergency replacement medical tablets needed immediately, priority express shipping today",High,Pending
+767,Hệ thống Siêu thị An Phát,Urgent order: express same-day delivery 18 medical tablets for VIP corporate client,High,Pending
+768,Ngô Thanh Thảo,"Budget order: 17 USB dust plugs, cheapest slow delivery option whenever available",Low,Pending
+769,John Smith,"Cần mua 1 micro thu âm podcast, giao hàng tiêu chuẩn bình thường",Medium,Pending
+770,Dương Hải Yến,"Mua 1 giá đỡ điện thoại bằng nhựa để bàn, chọn phương thức vận chuyển rẻ nhất",Low,Pending
+771,Võ Thị Ngọc,"Đơn nhỏ 1 dây đeo thẻ nhân viên và móc khóa, không cần vội, giao tuần sau cũng được",Low,Completed
+772,Huỳnh Tấn Phát,"Economy shipping small accessories: 12 cable ties, no hurry at all",Low,Completed
+773,Alex Tran,"Đơn phụ kiện giá rẻ: 1 bộ vệ sinh bàn phím và khăn lau màn hình, khi nào tiện giao cũng được, không gấp gáp",Low,Completed
+774,Huỳnh Tấn Phát,"Mua 1 đầu đọc thẻ nhớ USB giá rẻ, giá trị thấp, gửi đơn gom tiết kiệm",Low,Pending
+775,Văn phòng Luật Tân Tiến,"Normal delivery request for 14 surge power strips, regular courier timeframe",Medium,Pending
+776,Phạm Quốc Bảo,"Khách hàng cá nhân đặt 2 camera gia đình trong nhà, giao hàng tiêu chuẩn trong 2-3 ngày",Medium,Completed
+777,Apex Enterprise Corp,"Cần ship hỏa tốc ổ cứng RAID cho máy chủ, phục vụ hội thảo quốc tế tối nay",High,Pending
+778,Alex Tran,"Đơn hàng phụ kiện nhỏ: 5 cái kẹp giữ dây điện bàn làm việc, mua để dùng dần, gửi bưu điện tiết kiệm",Low,Completed
+779,Alex Tran,"Mua thêm 1 đầu đọc thẻ nhớ USB giá rẻ, không gấp, giao tiết kiệm 5-7 ngày",Low,Completed
+780,Trần Thị Lan Anh,"Đơn hàng tiêu chuẩn 2 bộ phát wifi gia đình, không quá gấp, giao trong 3 ngày làm việc",Medium,Pending
+781,Cao Văn Hùng,"Đơn nhỏ 4 viên pin tiểu AA dự phòng, đơn nhỏ không ưu tiên, giao chậm tiết kiệm",Low,Pending
+782,Dương Hải Yến,"Budget order: 15 phone cases, cheapest slow delivery option whenever available",Low,Completed
+783,Cao Văn Hùng,"Mua thêm 4 viên pin tiểu AA dự phòng, không vội nhận hàng, giao tiết kiệm trong 1 tuần",Low,Processing
+784,Lý Mỹ Linh,"Đơn phụ kiện giá rẻ: 2 móc treo tai nghe dán cạnh bàn, không vội nhận hàng, giao tiết kiệm trong 1 tuần",Low,Pending
+785,Phạm Quốc Bảo,"Cần mua 1 bảng vẽ điện tử, giao hàng bình thường về địa chỉ công ty",Medium,Completed
+786,Bùi Thị Mai,"Đơn hàng văn phòng gồm 2 ổ cứng di động 2TB, nhận hàng trong 3 đến 5 ngày tới",Medium,Completed
+787,Đặng Quang Huy,"Normal delivery request for 18 wireless printers, regular courier timeframe",Medium,Completed
+788,Trịnh Công Sơn,"Đơn hàng phụ kiện nhỏ: 1 dây đeo thẻ nhân viên và móc khóa, mua để dùng dần, gửi bưu điện tiết kiệm",Low,Completed
+789,Công ty Cơ khí Hòa Phát,"Đơn hàng khẩn cấp: 20 bộ máy tính văn phòng, cho sự kiện khai trương ngày mai",High,Pending
+790,Sarah Nguyen,"Khách đặt 1 ghế công thái học màu đen, giao hàng nhanh tiêu chuẩn trong 2 ngày tới",Medium,Completed
+791,Lý Mỹ Linh,"Mua thêm 2 nút che cổng USB chống bụi, khi nào tiện giao cũng được, không gấp gáp",Low,Pending
+792,Đặng Quang Huy,"Đặt hàng bình thường 3 ba lô đựng laptop, giao trong tuần này giờ hành chính",Medium,Processing
+793,Ngô Thanh Thảo,"Mua 3 ốp lưng điện thoại và kính cường lực, giao chậm không gấp",Low,Pending
+794,Tạ Quang Vinh,"Đặt lẻ 2 nút che cổng USB chống bụi, không vội nhận hàng, giao tiết kiệm trong 1 tuần",Low,Completed
+795,Hoàng Đức Thắng,"Đơn mua sắm định kỳ 1 máy in văn phòng HP và hộp mực, giao hàng tiêu chuẩn trong 2-3 ngày",Medium,Processing
+796,Đỗ Minh Tuấn,"Đơn phụ kiện giá rẻ: 2 sợi dây cáp sạc USB-C dự phòng, chọn phương thức vận chuyển rẻ nhất",Low,Completed
+797,Lý Mỹ Linh,"Đơn nhỏ 1 đầu đọc thẻ nhớ USB giá rẻ, chọn phương thức vận chuyển rẻ nhất",Low,Pending
+798,Tập đoàn Minh Long,Urgent order: express same-day delivery 18 server power units for VIP corporate client,High,Pending
+799,John Smith,"Standard order: 8 laptop backpacks, normal delivery within 3 business days",Medium,Processing
+800,Tạ Quang Vinh,"Đơn hàng phụ kiện nhỏ: 2 móc treo tai nghe dán cạnh bàn, không cần vội, giao tuần sau cũng được",Low,Pending
+801,Tập đoàn Minh Long,"Khách doanh nghiệp VIP yêu cầu gấp 50 tai nghe tổng đài chống ồn, trước giờ phát sóng trực tiếp tối nay",High,Completed
+802,Studio Phương Nam,"Critical bulk order 7 ergonomic office chairs, dispatch immediately via express courier",High,Pending
+803,Ngân hàng ACB - CN HCM,"Critical bulk order 6 4K projectors, dispatch immediately via express courier",High,Processing
+804,Trần Thị Lan Anh,"Cần mua 2 ổ cứng di động 2TB, vận chuyển tiêu chuẩn toàn quốc 2-4 ngày",Medium,Pending
+805,Bùi Thị Mai,"Cần mua 2 bàn phím cơ không dây, giao trong tuần này giờ hành chính",Medium,Pending
+806,Phan Gia Huy,"Mua thêm 10 bút bi văn phòng và sổ tay nhỏ, khi nào tiện giao cũng được, không gấp gáp",Low,Completed
+807,Đặng Quang Huy,"Đơn hàng văn phòng gồm 2 đế tản nhiệt laptop, giao trong tuần này giờ hành chính",Medium,Pending
+808,Phan Gia Huy,"Mua 2 nút che cổng USB chống bụi, mua để dùng dần, gửi bưu điện tiết kiệm",Low,Pending
+809,Công ty TNHH Sao Việt,"Đơn hàng khẩn cấp: 20 máy tính tiền POS, rất gấp, ưu tiên xử lý ngay lập tức",High,Completed
+810,Trịnh Công Sơn,"Khách mua lẻ 2 móc treo tai nghe dán cạnh bàn, khi nào tiện giao cũng được, không gấp gáp",Low,Completed
+811,Võ Thị Ngọc,"Mua 3 ốp lưng điện thoại và kính cường lực, mua để dùng dần, gửi bưu điện tiết kiệm",Low,Processing
+812,Công ty Truyền thông Sáng Tạo,"Emergency replacement RAID hard drives needed immediately, priority express shipping today",High,Processing
+813,Dương Hải Yến,"Economy shipping small accessories: 16 phone lanyards, no hurry at all",Low,Pending
+814,Hoàng Đức Thắng,"Standard business order 13 wireless printers, deliver within 3 to 4 working days",Medium,Pending
+815,Trịnh Công Sơn,"Đơn phụ kiện giá rẻ: 1 bộ vệ sinh bàn phím và khăn lau màn hình, giá trị thấp, gửi đơn gom tiết kiệm",Low,Completed
+816,Phạm Quốc Bảo,"Mua 5 chuột văn phòng Logitech, giao trong tuần này giờ hành chính",Medium,Processing
+817,Emily Le,"No rush small purchase: 13 keyboard stickers, standard economy mail",Low,Completed
+818,Global Tech Solutions,"Cần ship hỏa tốc 50 tai nghe tổng đài chống ồn, để xử lý sự cố hệ thống đang gián đoạn",High,Completed
+819,Cao Văn Hùng,"Mua thêm 2 móc treo tai nghe dán cạnh bàn, mua để dùng dần, gửi bưu điện tiết kiệm",Low,Processing
+820,Huỳnh Tấn Phát,"Đặt mua 2 sợi dây cáp sạc USB-C dự phòng, khi nào tiện giao cũng được, không gấp gáp",Low,Pending
+821,Phạm Quốc Bảo,"Đơn hàng tiêu chuẩn 4 thanh RAM 16GB DDR4, nhận hàng trong 3 đến 5 ngày tới",Medium,Completed
+822,Công ty Kế toán Minh Tâm,"Đặt mua 2 bộ phát wifi gia đình, nhận hàng trong 3 đến 5 ngày tới",Medium,Processing
+823,Võ Thị Ngọc,"Không vội, chọn ship rẻ nhất giúp mình",Low,Completed
+824,Văn phòng Luật Tân Tiến,"Đơn hàng tiêu chuẩn 3 màn hình máy tính 24 inch, hẹn giao vào cuối tuần này",Medium,Processing
+825,Ngân hàng ACB - CN HCM,"Khách VIP đặt gấp 5 máy lọc không khí công nghiệp, phục vụ hội thảo quốc tế tối nay",High,Processing
+826,Công ty Cơ khí Hòa Phát,"Đơn bảo hành đổi mới khẩn cấp 25 camera an ninh, rất gấp, ưu tiên xử lý ngay lập tức",High,Completed
+827,Hệ thống Siêu thị An Phát,"VIP customer urgent request: 8 conference room systems, handle with top priority right away",High,Completed
+828,Emily Le,"Đơn nhỏ 2 miếng kê cổ tay bằng mút mềm, khi nào tiện giao cũng được, không gấp gáp",Low,Pending
+829,Tạ Quang Vinh,"Đặt mua 5 cái kẹp giữ dây điện bàn làm việc, chọn gói giao hàng chậm tiết kiệm",Low,Processing
+830,Công ty Truyền thông Sáng Tạo,"Cần giao trước 17h hôm nay 30 thiết bị phát wifi chuyên dụng, cho khách hàng VIP đã thanh toán trước",High,Completed
+831,Công ty TNHH Sao Việt,"Yêu cầu giao ngay trong ngày 5 máy chiếu 4K, cho phòng họp tổng giám đốc sáng mai",High,Completed
+832,Công ty TNHH Sao Việt,"Khẩn cấp cần gửi ngay 10 laptop doanh nghiệp, phục vụ hội thảo quốc tế tối nay",High,Processing
+833,Phan Gia Huy,"Đơn nhỏ 1 hộp đựng thẻ nhớ nhỏ gọn, không vội nhận hàng, giao tiết kiệm trong 1 tuần",Low,Pending
+834,Phan Gia Huy,"No rush small purchase: 19 screen protectors, standard economy mail",Low,Pending
+835,Đặng Quang Huy,"Khách hàng cá nhân đặt 1 bàn nâng hạ thông minh, giao giờ hành chính trong tuần này",Medium,Pending
+836,Dương Hải Yến,"Mua thêm 5 cái kẹp giữ dây điện bàn làm việc, khi nào tiện giao cũng được, không gấp gáp",Low,Pending
+837,Công ty Kế toán Minh Tâm,"Mua 3 bộ sạc nhanh GaN 65W, giao hàng nhanh tiêu chuẩn trong 2 ngày tới",Medium,Processing
+838,Dương Hải Yến,"Đơn hàng phụ kiện nhỏ: 1 tấm dán bảo vệ bàn di chuột, chọn phương thức vận chuyển rẻ nhất",Low,Processing
+839,Sarah Nguyen,"Đơn hàng văn phòng gồm 3 ba lô đựng laptop, giao hàng nhanh tiêu chuẩn trong 2 ngày tới",Medium,Pending
+840,Tập đoàn Minh Long,"Đơn hàng khẩn cấp: 8 bộ lưu điện UPS công suất lớn, gửi bù gấp do giao thiếu hàng",High,Pending
+841,Emily Le,"Đặt lẻ 1 hộp đựng thẻ nhớ nhỏ gọn, giao chậm không gấp",Low,Pending
+842,Hoàng Đức Thắng,"Khách hàng cá nhân đặt 2 đèn LED bàn làm việc, vận chuyển tiêu chuẩn toàn quốc 2-4 ngày",Medium,Pending
+843,Lê Hoàng Nam,"Đơn mua sắm định kỳ 1 máy pha cà phê cỡ nhỏ, hẹn giao vào cuối tuần này",Medium,Pending
+844,Tập đoàn Minh Long,"Cần giao trước 17h hôm nay bộ thiết bị hội nghị trực tuyến, để xử lý sự cố hệ thống đang gián đoạn",High,Pending
+845,Công ty Logistics Đại Dương,"Khách doanh nghiệp VIP yêu cầu gấp 15 máy quét mã vạch, cho khách hàng VIP đã thanh toán trước",High,Completed
+846,Bùi Thị Mai,"Standard order: 18 home office routers, normal delivery within 3 business days",Medium,Completed
+847,Huỳnh Tấn Phát,"Đơn hàng phụ kiện nhỏ: 1 bộ tua vít mini mở ốc điện thoại, mua để dùng dần, gửi bưu điện tiết kiệm",Low,Pending
+848,Nguyễn Văn Minh,"Cần mua 2 ổ cứng SSD 1TB, hẹn giao vào cuối tuần này",Medium,Pending
+849,Hệ thống Siêu thị An Phát,"Đơn hàng khẩn cấp: ổ cứng RAID cho máy chủ, cho khách hàng VIP đã thanh toán trước",High,Completed
+850,Đỗ Minh Tuấn,"Đơn nhỏ 1 dây đeo thẻ nhân viên và móc khóa, chọn gói giao hàng chậm tiết kiệm",Low,Pending
+851,Công ty TNHH Sao Việt,"Đặt gấp 15 máy quét mã vạch, trước giờ phát sóng trực tiếp tối nay",High,Completed
+852,Huỳnh Tấn Phát,"No rush small purchase: 12 cable ties, standard economy mail",Low,Pending
+853,Vũ Thu Hà,"Đơn hàng tiêu chuẩn 2 ổ cứng SSD 1TB, hẹn giao vào cuối tuần này",Medium,Pending
+854,Đặng Quang Huy,"Standard order: 11 surge power strips, normal delivery within 3 business days",Medium,Processing
+855,John Smith,"Standard business order 16 mechanical keyboards, deliver within 3 to 4 working days",Medium,Pending
+856,Công ty Logistics Đại Dương,"Đơn ưu tiên cao: bộ thiết bị livestream, yêu cầu giao hỏa tốc nội thành",High,Completed
+857,Phan Gia Huy,"Low priority order: 10 cleaning cloths, economy shipping no rush",Low,Pending
+858,Huỳnh Tấn Phát,"Đơn nhỏ 1 bộ tua vít mini mở ốc điện thoại, giá trị thấp, gửi đơn gom tiết kiệm",Low,Pending
+859,Công ty Truyền thông Sáng Tạo,"Giao siêu tốc 20 bộ máy tính văn phòng, cho trung tâm dữ liệu đang cần thay gấp",High,Completed
+860,Công ty Truyền thông Sáng Tạo,Khẩn cấp gửi bù hàng thiếu cho đối tác VIP,High,Processing
+861,Công ty Cơ khí Hòa Phát,High priority enterprise order: 4 enterprise network switches required before tomorrow morning,High,Completed
+862,Alex Tran,"Đặt mua 1 đầu chuyển ổ cắm du lịch, chọn gói giao hàng chậm tiết kiệm",Low,Processing
+863,Global Tech Solutions,"Đơn hàng đền bù khách VIP: máy chủ server Dell PowerEdge, cho đoàn công tác chuẩn bị lên đường",High,Processing
+864,Tập đoàn Minh Long,"Giao gấp trong 2 giờ 12 máy trạm workstation, rất gấp, ưu tiên xử lý ngay lập tức",High,Completed
+865,Dương Hải Yến,"Đặt mua 2 nút che cổng USB chống bụi, không cần vội, giao tuần sau cũng được",Low,Processing
+866,Công ty Kế toán Minh Tâm,"Khách đặt 2 đèn LED bàn làm việc, vận chuyển tiêu chuẩn toàn quốc 2-4 ngày",Medium,Processing
+867,Lê Hoàng Nam,"Normal delivery request for 10 surge power strips, regular courier timeframe",Medium,Processing
+868,Emily Le,"Đơn phụ kiện giá rẻ: 10 bút bi văn phòng và sổ tay nhỏ, không cần vội, giao tuần sau cũng được",Low,Completed
+869,Võ Thị Ngọc,"Khách mua lẻ 1 quạt mini cầm tay USB giá rẻ, chọn gói giao hàng chậm tiết kiệm",Low,Completed
+870,Công ty Kế toán Minh Tâm,"Standard business order 2 wireless printers, deliver within 3 to 4 working days",Medium,Completed
+871,Tập đoàn Minh Long,"Giao gấp trong 2 giờ 20 bộ máy tính văn phòng, để xử lý sự cố hệ thống đang gián đoạn",High,Completed
+872,Tập đoàn Minh Long,High priority enterprise order: 8 medical tablets required before tomorrow morning,High,Pending
+873,Global Tech Solutions,"Giao gấp trong 2 giờ điện thoại flagship tặng đối tác, gửi bù gấp do giao thiếu hàng",High,Processing
+874,Huỳnh Tấn Phát,"Khách mua lẻ 2 miếng dán trang trí mặt lưng laptop, khi nào tiện giao cũng được, không gấp gáp",Low,Processing
+875,Công ty TNHH Sao Việt,"Giao gấp trong 2 giờ 25 camera an ninh, cho trung tâm dữ liệu đang cần thay gấp",High,Processing
+876,Ngân hàng ACB - CN HCM,"Critical bulk order 1 server power units, dispatch immediately via express courier",High,Processing
+877,Công ty Kế toán Minh Tâm,"Đặt hàng bình thường 1 máy đọc sách kèm bao da, giao hàng tiêu chuẩn trong 2-3 ngày",Medium,Pending
+878,Tập đoàn Minh Long,"Yêu cầu giao ngay trong ngày 50 tai nghe tổng đài chống ồn, cho đoàn công tác chuẩn bị lên đường",High,Pending
+879,Phạm Quốc Bảo,Mua 2 màn hình văn phòng giao tuần này,Medium,Completed
+880,Trần Thị Lan Anh,"Khách đặt 1 bàn nâng hạ thông minh, vận chuyển tiêu chuẩn toàn quốc 2-4 ngày",Medium,Pending
+881,Tập đoàn Minh Long,"Yêu cầu giao ngay trong ngày 5 máy chiếu 4K, cho bệnh viện dùng ngay trong chiều nay",High,Completed
+882,Alex Tran,"Low priority order: 12 cable ties, economy shipping no rush",Low,Completed
+883,Ngân hàng ACB - CN HCM,"Yêu cầu giao ngay trong ngày điện thoại flagship tặng đối tác, trước giờ phát sóng trực tiếp tối nay",High,Pending
+884,Tập đoàn Minh Long,"Đặt gấp máy chủ server Dell PowerEdge, cho sự kiện khai trương ngày mai",High,Processing
+885,Phan Gia Huy,"Đặt lẻ 1 bộ tua vít mini mở ốc điện thoại, chọn phương thức vận chuyển rẻ nhất",Low,Processing
+886,Phan Gia Huy,"Đơn phụ kiện giá rẻ: 2 miếng kê cổ tay bằng mút mềm, chọn phương thức vận chuyển rẻ nhất",Low,Completed
+887,Apex Enterprise Corp,"Giao hỏa tốc bộ thiết bị hội nghị trực tuyến, cho sự kiện khai trương ngày mai",High,Completed
+888,Phạm Quốc Bảo,"Khách hàng cá nhân đặt 3 ba lô đựng laptop, nhận hàng trong 3 đến 5 ngày tới",Medium,Completed
+889,Cao Văn Hùng,"Đơn phụ kiện giá rẻ: 3 ốp lưng điện thoại và kính cường lực, không vội nhận hàng, giao tiết kiệm trong 1 tuần",Low,Pending
+890,Công ty Truyền thông Sáng Tạo,"Giao siêu tốc 15 màn hình đồ họa, cho phòng họp tổng giám đốc sáng mai",High,Pending
+891,Tập đoàn Minh Long,"Cần ship hỏa tốc 20 máy tính tiền POS, trước giờ phát sóng trực tiếp tối nay",High,Completed
+892,Hoàng Đức Thắng,"Đặt mua 2 bàn phím cơ không dây, nhận hàng trong 3 đến 5 ngày tới",Medium,Processing
+893,Võ Thị Ngọc,"Mua 1 giá đỡ điện thoại bằng nhựa để bàn, đơn nhỏ không ưu tiên, giao chậm tiết kiệm",Low,Processing
+894,Bùi Thị Mai,"Đơn mua sắm định kỳ 1 bàn nâng hạ thông minh, giao giờ hành chính trong tuần này",Medium,Completed
+895,Dương Hải Yến,"Đơn phụ kiện giá rẻ: 1 bộ nút keycap trang trí bàn phím, giá trị thấp, gửi đơn gom tiết kiệm",Low,Processing
+896,Global Tech Solutions,"Giao siêu tốc bộ thiết bị hội nghị trực tuyến, phục vụ hội thảo quốc tế tối nay",High,Processing
+897,Công ty TNHH Sao Việt,"Giao hỏa tốc 5 máy lọc không khí công nghiệp, cho phòng họp tổng giám đốc sáng mai",High,Pending
+898,Emily Le,"Khách mua lẻ 1 bộ nút keycap trang trí bàn phím, giao chậm không gấp",Low,Processing
+899,Apex Enterprise Corp,"VIP customer urgent request: 14 MacBook Pro laptops, handle with top priority right away",High,Processing
+900,Tập đoàn Minh Long,Khách VIP yêu cầu giao khẩn cấp,High,Processing

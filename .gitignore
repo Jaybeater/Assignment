@@ -1,0 +1,17 @@
+﻿.env
+.venv/
+__pycache__/
+*.py[cod]
+.env.*
+!.env.example
+.pytest_cache/
+*.log
+
+# Cho phép commit file mẫu Vercel, vẫn chặn các file .env chứa thông tin thật.
+!.env.vercel.example
+# Thông tin liên kết Vercel CLI và các file local không dùng chung.
+.vercel/
+venv/
+*.db
+*.sqlite
+*.sqlite3

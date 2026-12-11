@@ -1,0 +1,65 @@
+{% extends 'base.html' %}{# Kế thừa sidebar, header và footer chung. #}
+{% from 'components.html' import icon, priority_badge, status_badge %}
+{% set page = 'orders' %}
+{% set high_orders = orders | selectattr('priority', 'equalto', 'High') | list %}{# Thống kê lấy từ các bản ghi thật. #}
+{% set processing_orders = orders | selectattr('status', 'equalto', 'Processing') | list %}
+{% set completed_orders = orders | selectattr('status', 'equalto', 'Completed') | list %}
+{% block title %}Tổng quan đơn hàng{% endblock %}
+{% block content %}
+  <section class="page-heading">
+    <div><span class="eyebrow">TỔNG QUAN</span><h1>Quản lý đơn hàng</h1><p>Mọi đơn hàng, đúng mức ưu tiên. Theo dõi và xử lý cùng AI.</p></div>
+    <div class="heading-actions"><a class="button button-white" href="{{ url_for('orders_page') }}">{{ icon('refresh') }} Làm mới</a><a class="button button-primary" href="{{ url_for('create_order_page') }}">{{ icon('plus') }} Tạo đơn hàng</a></div>
+  </section>
+  <section class="stats-grid" aria-label="Thống kê đơn hàng">
+    <article class="stat-card"><div class="stat-top"><span>Tổng đơn hàng</span><span class="stat-icon blue">{{ icon('box') }}</span></div><div class="stat-number">{{ orders | length }}<span>đơn hàng</span></div><p>Tất cả đơn trong hệ thống</p></article>
+    <article class="stat-card"><div class="stat-top"><span>Ưu tiên cao</span><span class="stat-icon orange">{{ icon('bolt') }}</span></div><div class="stat-number">{{ high_orders | length }}<span>đơn hàng</span></div><p><span class="tiny-dot orange-dot"></span>Cần được quan tâm sớm</p></article>
+    <article class="stat-card"><div class="stat-top"><span>Đang xử lý</span><span class="stat-icon purple">{{ icon('loader') }}</span></div><div class="stat-number">{{ processing_orders | length }}<span>đơn hàng</span></div><p>Đang trong quá trình thực hiện</p></article>
+    <article class="stat-card"><div class="stat-top"><span>Đã hoàn tất</span><span class="stat-icon green">{{ icon('check-circle') }}</span></div><div class="stat-number">{{ completed_orders | length }}<span>đơn hàng</span></div><p><span class="tiny-dot green-dot"></span>Hoàn thành xử lý</p></article>
+  </section>
+  <section class="panel orders-panel" aria-labelledby="orders-heading">
+    <div class="panel-heading"><div class="section-title"><span class="section-icon">{{ icon('box') }}</span><h2 id="orders-heading">Danh sách đơn hàng</h2><span class="count-badge">{{ orders | length }}</span></div><span class="subtle-text">Mới nhất trước</span></div>
+    {% if orders %}{# JavaScript mở bộ lọc khi gắn xong sự kiện; khi không có JS, bảng vẫn xem được. #}
+    <div class="table-toolbar" data-filter-toolbar hidden>
+      <label class="search-field">{{ icon('search') }}<span class="sr-only">Tìm kiếm đơn hàng</span><input id="order-search" type="search" placeholder="Tìm mã đơn, khách hàng, mô tả…" autocomplete="off"></label>
+      <div class="filter-fields">
+        <label class="select-field"><span class="sr-only">Lọc mức ưu tiên</span><select id="priority-filter"><option value="">Mọi mức ưu tiên</option><option value="High">Ưu tiên cao</option><option value="Medium">Ưu tiên trung bình</option><option value="Low">Ưu tiên thấp</option></select>{{ icon('down') }}</label>
+        <label class="select-field"><span class="sr-only">Lọc trạng thái</span><select id="status-filter"><option value="">Mọi trạng thái</option><option value="Pending">Chờ xử lý</option><option value="Processing">Đang xử lý</option><option value="Completed">Hoàn tất</option></select>{{ icon('down') }}</label>
+      </div>
+    </div>
+    <div class="table-scroll" tabindex="0" role="region" aria-label="Bảng đơn hàng, có thể cuộn ngang trên màn hình nhỏ">
+      <table class="orders-table"><thead><tr><th scope="col">Mã đơn</th><th scope="col">Khách hàng</th><th scope="col">Nội dung đơn hàng</th><th scope="col">Mức ưu tiên</th><th scope="col">Trạng thái</th><th scope="col" class="text-right">Thao tác</th></tr></thead><tbody>
+        {% for order in orders %}{# Nhãn gốc nằm trong data-* để bộ lọc so sánh chính xác. #}
+        <tr data-order-row data-priority="{{ order.priority }}" data-status="{{ order.status }}">
+          <td class="order-id" data-search-text>#{{ '%03d' | format(order.order_id) }}</td>
+          <td><div class="customer-cell"><span class="customer-avatar avatar-{{ loop.index0 % 4 }}">{{ order.customer_name[:1] | upper }}</span><span class="customer-name" data-search-text>{{ order.customer_name }}</span></div></td>
+          <td class="description-cell"><p class="order-description{% if order.product_description | length > 110 %} can-collapse{% endif %}" id="description-{{ order.order_id }}" data-search-text>{{ order.product_description }}</p>{% if order.product_description | length > 110 %}<button class="text-button read-more" type="button" aria-expanded="false" aria-controls="description-{{ order.order_id }}" data-description-toggle hidden>Đọc thêm</button>{% endif %}</td>
+          <td>{{ priority_badge(order.priority) }}</td><td>{{ status_badge(order.status) }}</td>
+          <td><div class="row-actions"><a class="icon-button edit-button" href="{{ url_for('edit_order_page', order_id=order.order_id) }}" aria-label="Sửa đơn #{{ order.order_id }}" title="Sửa đơn">{{ icon('edit') }}</a><form method="post" action="{{ url_for('delete_order_form', order_id=order.order_id) }}" data-delete-form data-order-id="{{ order.order_id }}" data-customer="{{ order.customer_name }}" onsubmit="if (!window.orderUIReady) return confirm('Xóa đơn hàng và toàn bộ nhật ký email liên quan?');"><button class="icon-button delete-button" type="submit" aria-label="Xóa đơn #{{ order.order_id }}" title="Xóa đơn">{{ icon('trash') }}</button></form></div></td>
+        </tr>
+        {% endfor %}
+        <tr id="no-filter-results" hidden><td colspan="6"><div class="filter-empty">{{ icon('search') }}<strong>Không tìm thấy đơn hàng phù hợp</strong><span>Thử từ khóa khác hoặc đặt lại bộ lọc.</span><button class="text-button" type="button" data-reset-filters>Xóa bộ lọc</button></div></td></tr>
+      </tbody></table>
+    </div>
+    <div class="table-footer"><span id="order-result-count" role="status" aria-live="polite">Hiển thị {{ orders | length }} / {{ orders | length }} đơn hàng</span><span>{{ icon('shield') }} Ưu tiên được phân loại tự động</span></div>
+    {% else %}
+    <div class="empty-state"><span class="empty-art">{{ icon('box') }}<span class="empty-spark">{{ icon('sparkles') }}</span></span><h3>Đơn hàng đầu tiên bắt đầu từ đây</h3><p>Thêm thông tin khách hàng và mô tả.<br>AI sẽ giúp bạn xác định mức ưu tiên phù hợp.</p><a class="button button-primary" href="{{ url_for('create_order_page') }}">{{ icon('plus') }} Tạo đơn hàng đầu tiên</a></div>
+    {% endif %}
+  </section>
+  <section class="panel email-panel" id="email-logs" aria-labelledby="email-heading">
+    <div class="panel-heading"><div class="section-title"><span class="section-icon violet">{{ icon('sparkles') }}</span><h2 id="email-heading">Trợ lý email AI</h2><span class="ai-label">Gemini</span></div><a class="text-button" href="{{ url_for('orders_page') }}#email-logs">{{ icon('refresh') }} Cập nhật kết quả</a></div>
+    <div class="email-intro"><span>Bản nháp xác nhận cho đơn ưu tiên cao. Chưa gửi đến khách hàng.</span><span class="config-label {{ 'is-configured' if gemini_ready else '' }}"><span class="tiny-dot"></span>{{ 'Đã cấu hình Gemini' if gemini_ready else 'Chưa cấu hình Gemini' }}</span></div>
+    {% if not gemini_ready %}<div class="notice notice-warning">{{ icon('info') }}<p>Cần cấu hình Gemini để soạn email. Các chức năng quản lý và phân loại đơn vẫn sử dụng được.</p></div>{% endif %}
+    <div class="email-list">
+      {% for log in logs %}{# details hỗ trợ mở/thu gọn bằng cả chuột và bàn phím. #}
+      {% set failed = log.email_content.startswith('[LỖI]') %}
+      <details class="email-item {{ 'email-failed' if failed else '' }}" {% if loop.first %}open{% endif %}>
+        <summary><span class="email-item-icon">{{ icon('info' if failed else 'mail') }}</span><span class="email-item-title"><strong>Đơn #{{ '%03d' | format(log.order_id) }}</strong><span>{{ 'Không thể soạn email' if failed else 'Bản nháp email xác nhận' }}<span class="log-id"> · Nhật ký #{{ log.id }}</span></span></span><span class="email-state {{ 'failed' if failed else 'success' }}">{{ icon('info' if failed else 'check') }}{{ 'Chưa soạn được' if failed else 'Đã soạn' }}</span>{{ icon('down', 'email-chevron') }}</summary>
+        <div class="email-detail"><div class="email-detail-heading"><span>{{ 'THÔNG TIN LỖI' if failed else 'NỘI DUNG EMAIL' }}</span>{% if not failed %}<button class="text-button" type="button" data-copy-target="email-{{ log.id }}" hidden>{{ icon('copy') }} Sao chép</button>{% endif %}</div><pre class="email-content" id="email-{{ log.id }}">{{ log.email_content }}</pre></div>{# Luôn escape nội dung khách hàng và Gemini, không dùng safe. #}
+      </details>
+      {% else %}<div class="email-empty"><span class="email-empty-icon">{{ icon('mail') }}</span><div><h3>Chưa có bản nháp email</h3><p>Khi bạn tạo đơn ưu tiên cao, Gemini sẽ soạn email tại đây.<br>Đợi vài giây rồi chọn “Cập nhật kết quả”.</p></div><span class="email-empty-decoration" aria-hidden="true">{{ icon('sparkles') }}</span></div>{% endfor %}
+    </div>
+  </section>
+{% endblock %}
+{% block dialogs %}
+  <dialog class="confirm-dialog" id="delete-dialog" aria-labelledby="delete-heading" aria-describedby="delete-description"><div class="dialog-symbol">{{ icon('trash') }}</div><h2 id="delete-heading">Xóa đơn hàng này?</h2><p id="delete-description">Đơn hàng và toàn bộ nhật ký email liên quan sẽ được xóa.</p><p class="delete-order-label" id="delete-order-label"></p><div class="dialog-actions"><form method="dialog"><button class="button button-white" type="submit" autofocus>Giữ lại đơn</button></form><button class="button button-danger" type="button" id="confirm-delete">{{ icon('trash') }} Xóa đơn hàng</button></div></dialog>{# Chỉ gửi POST xóa sau khi người dùng xác nhận. #}
+{% endblock %}
