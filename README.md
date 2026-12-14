@@ -185,12 +185,12 @@ cầu của người học. Cần xác nhận với giảng viên việc thay nh
 
 Khi thêm mới đơn High qua web hoặc API:
 
-1. Phân loại, lưu đơn và commit vào PostgreSQL.
+1. Phân loại và lưu đơn cùng một nhật ký có nội dung rỗng (đang soạn) vào PostgreSQL.
 2. Xếp `draft_email_task` vào BackgroundTasks và trả response.
 3. Task dùng `httpx.AsyncClient` gọi Gemini bằng `await`; thử lại tối đa 3 lần
    khi lỗi mạng, 429 hoặc 5xx. Không retry lỗi 401/403.
-4. Mở session riêng, lưu nội dung vào `order_logs` và đóng trong `finally`.
-5. Tải lại trang danh sách để xem nhật ký. Ứng dụng chỉ soạn bản nháp, không gửi mail.
+4. Tác vụ dùng session riêng để cập nhật nội dung vào đúng dòng trong `order_logs`.
+5. Trang danh sách tự hiển thị bản nháp hoặc lỗi khi tác vụ kết thúc. Ứng dụng chỉ soạn bản nháp, không gửi mail.
 
 Medium/Low không gọi Gemini; sửa đơn cũng không tạo email mới theo phạm vi PDF.
 Nhật ký là lịch sử, nên sau khi sửa đơn có thể còn email phản ánh thông tin cũ.
@@ -228,9 +228,10 @@ Tìm kiếm mã đơn, tên khách hoặc mô tả hỗ trợ tiếng Việt kh�
 lọc mức ưu tiên và trạng thái. Thống kê phản ánh toàn bộ đơn, không bị thay đổi
 bởi bộ lọc bảng. Bộ lọc chỉ tác động phần hiển thị, không sửa database.
 
-Mở nhật ký email để xem nội dung hoặc sao chép bản nháp. Chọn “Cập nhật kết quả”
-để lấy nhật ký mới của tác vụ nền. Nhãn “Đã cấu hình Gemini” chỉ cho biết đã
-điền key/model; không phải kết quả kiểm tra kết nối trực tiếp.
+Với mỗi bản nháp đang chờ, trang kiểm tra nhật ký khoảng 3 giây một lần.
+Khi có kết quả, trang tự mở đúng email để xem và sao chép. Nếu sau khoảng
+2 phút vẫn chưa có kết quả, chọn “Cập nhật kết quả” để kiểm tra lại.
+Nhãn “Đã cấu hình Gemini” chỉ cho biết đã điền key và tên model.
 
 Form tạo/sửa có hướng dẫn, bộ đếm ký tự và hiển thị lỗi từ server. Xóa đơn cần
 xác nhận; chọn “Giữ lại đơn” hoặc nhấn Escape để hủy. CSS/JavaScript được phục vụ

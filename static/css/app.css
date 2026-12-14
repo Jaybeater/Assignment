@@ -157,6 +157,11 @@ h1 { font-size: clamp(24px, 2.2vw, 31px); letter-spacing: -.8px; font-weight: 70
 .email-list { padding: 0 23px; }
 .email-item { border-bottom: 1px solid var(--line); }
 .email-item:last-child { border-bottom: 0; }
+.email-waiting { display: flex; align-items: center; gap: 12px; padding: 18px 0; }
+.email-waiting .email-item-icon { color: var(--primary); background: var(--primary-soft); }
+.email-waiting .icon { animation: draft-spin 1s linear infinite; }
+.email-waiting .email-item-title > span { color: #416494; }
+@keyframes draft-spin { to { transform: rotate(360deg); } }
 .email-item summary { display: flex; align-items: center; gap: 12px; padding: 18px 0; cursor: pointer; list-style: none; }
 .email-item summary::-webkit-details-marker { display: none; }
 .email-item-icon { display: grid; place-items: center; width: 35px; height: 35px; border-radius: 10px; color: #8b9cbf; background: #f1f5fc; flex-shrink: 0; }

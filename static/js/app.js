@@ -117,13 +117,62 @@
     try { if (!document.execCommand("copy")) throw new Error("copy failed"); }
     finally { field.remove(); }
   };
-  document.querySelectorAll("[data-copy-target]").forEach(button => {
-    button.hidden = false;
-    button.addEventListener("click", async () => {
-      try { await copyText(document.getElementById(button.dataset.copyTarget).textContent); showToast("Đã sao chép nội dung email."); }
-      catch { showToast("Chưa sao chép được. Bạn có thể chọn văn bản và nhấn Ctrl+C."); }
+  // Gắn nút sao chép cho cả email đã có sẵn và bản nháp vừa tải về.
+  const enableEmailCopy = root => {
+    root.querySelectorAll("[data-copy-target]").forEach(button => {
+      button.hidden = false;
+      button.addEventListener("click", async () => {
+        try { await copyText(document.getElementById(button.dataset.copyTarget).textContent); showToast("Đã sao chép nội dung email."); }
+        catch { showToast("Chưa sao chép được. Bạn có thể chọn văn bản và nhấn Ctrl+C."); }
+      });
     });
-  });
+  };
+  enableEmailCopy(document);
+
+  // Mỗi dòng chờ theo dõi đúng một nhật ký. GET chỉ đọc kết quả, không gọi lại Gemini.
+  const watchDraft = row => {
+    const deadline = Date.now() + 120_000; // Dừng sau khoảng 2 phút nếu tác vụ nền bị gián đoạn.
+    const message = row.querySelector("[data-draft-message]");
+    const orderLabel = row.querySelector("strong").textContent;
+    const stopWaiting = text => {
+      row.querySelector(".email-item-icon").hidden = true; // Ngừng hiển thị vòng quay.
+      message.textContent = text;
+    };
+    const checkDraft = async () => {
+      if (!row.isConnected) return;
+      try {
+        const response = await fetch(row.dataset.draftUrl, {
+          cache: "no-store", signal: AbortSignal.timeout(10_000), // Giới hạn thời gian chờ từng lần đọc.
+        });
+        if (response.status === 404) {
+          stopWaiting("Nhật ký email không còn tồn tại.");
+          return;
+        }
+        if (response.status === 200) {
+          // Chỉ lấy mục email đã được Jinja dựng và escape trên máy chủ.
+          const fragment = document.createElement("template");
+          fragment.innerHTML = await response.text();
+          const item = fragment.content.querySelector("details.email-item");
+          if (!item) throw new Error("Không tìm thấy bản nháp.");
+          enableEmailCopy(item);
+          row.replaceWith(item); // Giữ nguyên bộ lọc, bảng đơn và các email khác đang mở.
+          showToast(orderLabel + (item.classList.contains("email-failed") ? " chưa soạn được email." : " đã có bản nháp email."));
+          return; // Dừng theo dõi cả khi Gemini trả lỗi đã ghi vào nhật ký.
+        }
+        if (response.status !== 202) throw new Error("Chưa đọc được nhật ký.");
+        message.textContent = "Gemini đang soạn email xác nhận…";
+      } catch {
+        message.textContent = "Chưa tải được kết quả. Đang thử lại…";
+      }
+      if (Date.now() >= deadline) {
+        stopWaiting("Chưa có kết quả. Bạn có thể chọn “Cập nhật kết quả” để kiểm tra lại.");
+        return;
+      }
+      setTimeout(checkDraft, 3000); // Chờ lần đọc trước kết thúc để không gửi yêu cầu chồng nhau.
+    };
+    setTimeout(checkDraft, 3000); // Lần đầu kiểm tra sau 3 giây.
+  };
+  document.querySelectorAll("[data-draft-url]").forEach(watchDraft);
 
   // Form vẫn được kiểm tra bởi HTML/Pydantic; JS chỉ đếm ký tự và báo trạng thái đang gửi.
   const description = document.getElementById("product_description");

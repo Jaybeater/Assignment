@@ -99,7 +99,7 @@ Mở trang gốc và `/html/orders`: giao diện, CSS và JavaScript phải tả
 Mở `/docs`, Authorize bằng APP_API_KEY rồi thử API.
 
 Tạo ba đơn High/Medium/Low như bảng ví dụ trong README. Đơn High mới sẽ tạo
-tác vụ Gemini; chờ rồi tải lại Nhật ký email AI. Kiểm tra hai bảng `orders`
+tác vụ Gemini. Nhật ký email AI tự cập nhật khi có kết quả. Kiểm tra hai bảng `orders`
 và `order_logs` trên Supabase để xác nhận dữ liệu lưu đúng môi trường.
 
 Nếu startup lỗi: xem Runtime Logs, kiểm tra DATABASE_URL, quyền tạo bảng,

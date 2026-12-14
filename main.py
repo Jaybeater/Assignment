@@ -76,7 +76,9 @@ def find_order(db: Session, order_id: int) -> Order:  # Tìm đơn theo mã và 
 def create_order_record(data: OrderCreate, db: Session, background_tasks: BackgroundTasks) -> Order:  # Dùng chung logic tạo đơn, dự đoán ưu tiên và lên lịch email.
     # model_dump chuyển schema Pydantic thành dict để khởi tạo ORM.
     order = Order(**data.model_dump(), priority=predict_priority(data.product_description))  # model_dump() đổi schema thành dict; ** tách dict thành tham số và thêm nhãn ML.
-    db.add(order)  # Đưa đơn mới vào session để chờ ghi xuống database.
+    if order.priority == "High":  # Chỉ đơn High mới có bản nháp cần theo dõi.
+        order.logs.append(OrderLog(email_content=""))  # Nội dung rỗng đánh dấu đang soạn, lưu cùng giao dịch với đơn.
+    db.add(order)  # SQLAlchemy tự gắn order_id cho nhật ký qua quan hệ order.logs.
     db.commit()  # Commit trước khi xếp task: tác vụ nền phải tìm được đơn đã lưu.
     db.refresh(order)  # Đọc lại dữ liệu của đơn từ database, gồm cả ID tự sinh.
     logger.info("Đã tạo đơn #%s; priority=%s", order.order_id, order.priority)  # Ghi nhật ký thông tin về thao tác vừa thực hiện.
@@ -172,10 +174,11 @@ async def draft_email_task(order_id: int, customer_name: str, product_descriptio
         except Exception:  # Bắt các lỗi ngoài dự kiến để tác vụ nền ghi nhận thất bại.
             email = "[LỖI] Phản hồi Gemini không đúng định dạng hoặc không thể soạn email."  # Chuẩn bị thông báo lỗi để lưu vào nhật ký thay cho bản nháp email.
         # Truy vấn sau khi gọi mạng: không giữ connection DB trong lúc chờ LLM.
-        if db.get(Order, order_id) is None:  # Kiểm tra đơn còn tồn tại sau thời gian chờ Gemini trả lời.
-            logger.info("Bỏ qua email vì đơn #%s đã bị xóa", order_id)  # Ghi nhật ký thông tin về thao tác vừa thực hiện.
-            return  # Kết thúc hàm hiện tại, không tiếp tục tạo nhật ký cho đơn đã xóa.
-        db.add(OrderLog(order_id=order_id, email_content=email))  # Tạo nhật ký chứa bản nháp email hoặc thông báo lỗi, gắn với đơn hàng.
+        log = db.scalar(select(OrderLog).where(OrderLog.order_id == order_id, OrderLog.email_content == ""))  # Chỉ lấy bản nháp đang chờ của đơn này.
+        if log is None:  # Đơn bị xóa thì nhật ký cũng bị xóa theo, hoặc tác vụ đã có kết quả.
+            logger.info("Không còn bản nháp đang chờ cho đơn #%s", order_id)
+            return
+        log.email_content = email  # Điền email hoặc lỗi vào đúng dòng đã hiển thị trên dashboard.
         db.commit()  # Xác nhận giao dịch và lưu các thay đổi đang chờ xuống database.
         logger.info("Tác vụ email đơn #%s: %s", order_id, "thất bại" if email.startswith("[LỖI]") else "hoàn tất")  # Ghi nhật ký thông tin về thao tác vừa thực hiện.
     except SQLAlchemyError as exc:  # Bắt lỗi database khi lưu nhật ký của tác vụ nền.
@@ -231,6 +234,20 @@ def orders_page(request: Request, db: Session = Depends(get_db)):  # Đọc dữ
         "orders": orders, "logs": logs,  # Cung cấp đơn hàng và nhật ký để template lặp và hiển thị.
         "gemini_ready": bool(os.getenv("GEMINI_API_KEY", "").strip() and os.getenv("GEMINI_MODEL", "").strip()),  # Đánh dấu đã điền key và model; chưa xác nhận hai giá trị này dùng được.
     })
+
+
+@app.get("/html/email-logs/{log_id}", response_class=HTMLResponse, include_in_schema=False)
+def email_log_item(log_id: int, request: Request, db: Session = Depends(get_db)):
+    """Đọc một nhật ký cho dashboard, không tạo thêm tác vụ Gemini."""
+    log = db.get(OrderLog, log_id)  # Tìm đúng nhật ký qua khóa chính, kể cả khi nhiều đơn đang được soạn.
+    if log is None:
+        raise HTTPException(404, "Nhật ký email không còn tồn tại.")
+    if not log.email_content:
+        return Response(status_code=202, headers={"Cache-Control": "no-store"})  # Gemini chưa trả kết quả.
+    return templates.TemplateResponse(  # Dùng cùng giao diện cho cả email thành công và thông báo lỗi.
+        request=request, name="email_item.html", context={"log": log, "expanded": True},
+        headers={"Cache-Control": "no-store"},
+    )
 
 
 def render_form(request: Request, values: dict, order_id: int | None = None, errors: list | None = None):  # Dùng chung logic dựng form tạo/sửa và hiển thị lỗi nhập liệu.

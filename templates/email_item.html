@@ -1,0 +1,24 @@
+{# Dùng chung cho lần tải trang đầu tiên và khi JavaScript nhận kết quả mới. #}
+{% from 'components.html' import icon %}
+{% set failed = log.email_content.startswith('[LỖI]') %}
+<details class="email-item {{ 'email-failed' if failed else '' }}" {% if expanded %}open{% endif %}>
+  <summary>
+    <span class="email-item-icon">{{ icon('info' if failed else 'mail') }}</span>
+    <span class="email-item-title">
+      <strong>Đơn #{{ '%03d' | format(log.order_id) }}</strong>
+      <span>{{ 'Không thể soạn email' if failed else 'Bản nháp email xác nhận' }}<span class="log-id"> · Nhật ký #{{ log.id }}</span></span>
+    </span>
+    <span class="email-state {{ 'failed' if failed else 'success' }}">{{ icon('info' if failed else 'check') }}{{ 'Chưa soạn được' if failed else 'Đã soạn' }}</span>
+    {{ icon('down', 'email-chevron') }}
+  </summary>
+  <div class="email-detail">
+    <div class="email-detail-heading">
+      <span>{{ 'THÔNG TIN LỖI' if failed else 'NỘI DUNG EMAIL' }}</span>
+      {% if not failed %}
+        <button class="text-button" type="button" data-copy-target="email-{{ log.id }}" hidden>{{ icon('copy') }} Sao chép</button>
+      {% endif %}
+    </div>
+    {# Jinja tự escape nội dung để tên khách và phản hồi Gemini chỉ hiển thị dưới dạng văn bản. #}
+    <pre class="email-content" id="email-{{ log.id }}">{{ log.email_content }}</pre>
+  </div>
+</details>
